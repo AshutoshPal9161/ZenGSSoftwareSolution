@@ -458,14 +458,7 @@ a {
     height: 220px;
   }
 
-  .visual-card {
-    width: 220px;
-    height: 220px;
-  }
 
-  .visual-card h2 {
-    font-size: 85px;
-  }
 
   .grid {
     grid-template-columns: 1fr;
