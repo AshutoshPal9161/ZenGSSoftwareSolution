@@ -5,21 +5,47 @@ import PageBanner from './PageBanner';
 import ProjectCard from './ProjectCard';
 import ServiceCard from './ServiceCard';
 import CallToAction from './CallToAction';
-
 import "./Hero.css"
+import TechSection from './techsection/TechSection';
+
 
 const services = [
-  ["✳", "AI Development", "Intelligent AI solutions and business automation."],
-  ["⌘", "Software Development", "Custom software built for your business."],
-  ["🌐", "Web Development", "Modern, responsive and scalable websites."],
-  ["▣", "App Development", "Powerful mobile application experiences."],
-  ["◎", "IT Consulting", "Technology strategy and digital transformation."]
+  [
+    "✳",
+    "AI Development",
+    "Intelligent AI-powered solutions, machine learning models, chatbots, and business process automation."
+  ],
+  [
+    "⌘",
+    "Software Development",
+    "Custom software solutions designed to streamline operations, improve productivity, and support business growth."
+  ],
+  [
+    "🌐",
+    "Web Development",
+    "Modern, responsive, secure, and scalable websites and web applications tailored to your business needs."
+  ],
+  [
+    "▣",
+    "App Development",
+    "High-performance Android and iOS applications delivering seamless user experiences and powerful functionality."
+  ],
+  [
+    "◎",
+    "IT Consulting",
+    "Expert technology consulting, IT strategy, and digital transformation services to help businesses make smarter decisions."
+  ],
+  [
+    "☁",
+    "Digital Transformation",
+    "Modernize legacy systems through cloud migration, microservices architecture, automated CI/CD pipelines, and integrated data solutions."
+  ]
 ];
 
 const projects = [
-  ["E-Commerce Platform", "Web Development", "React • Django • MySQL"],
-  ["Business Management", "Software Development", "Python • Django • REST API"],
-  ["AI Solutions", "AI Development", "Python • AI • Automation"]
+  ["/images/ecommerc.jpg", "E-Commerce Platform", "Web Development", "React • Django • MySQL"],
+  ["/images/business.jpg", "Business Management", "Software Development", "Python • Django • REST API"],
+  ["/images/aisolution.jpg", "AI Solutions", "AI Development", "Python • AI • Automation"]
 ];
 
 const jobs = [
@@ -44,11 +70,11 @@ function Hero() {
       <section className="hero background">
         <div className="container hero-grid">
           <div>
-            <span className="eyebrow">
+            <span className="anim eyebrow">
               YOUR TECHNOLOGY PARTNER
             </span>
 
-            <h1>
+            <h1 className=' anim boldline'>
               Innovate Ideas.
               <br />
               <span>Build Digital</span>
@@ -56,13 +82,13 @@ function Hero() {
               Futures.
             </h1>
 
-            <p>
+            <p className=' anim content'>
               We deliver innovative software, AI,
               web and mobile solutions to help
               businesses grow in the digital world.
             </p>
 
-            <div className="hero-buttons">
+            <div className=" anim hero-buttons">
               <Link to="/services" className="primary-button">
                 Explore Services ↗
               </Link>
@@ -72,7 +98,7 @@ function Hero() {
               </Link>
             </div>
 
-            <div className="tagline">
+            <div className=" anim tagline">
               INNOVATE <span>•</span> DEVELOP <span>•</span> GROW
             </div>
           </div>
@@ -83,16 +109,16 @@ function Hero() {
 
               <div className="floating-card top-card">
                 ✦ Intelligent Solutions </div>
-                
+
               <div className="floating-card bottom-card">
                 ↗ Business Growth</div>
 
               <div className="floating-card left-card">
-              ✦ Innovative Technology </div>
+                ✦ Innovative Technology </div>
 
-                <div className="floating-card right-card">
+              <div className="floating-card right-card">
                 ↗ Digital Excellence</div>
-                
+
             </div>
 
             <div className="visual-card">
@@ -166,6 +192,8 @@ function Hero() {
             title="Featured Projects"
           />
 
+
+
           <div className="grid">
             {projects.map((project) => (
               <ProjectCard
@@ -177,6 +205,7 @@ function Hero() {
         </div>
       </section>
 
+      <TechSection />
       <CallToAction />
     </>
   );

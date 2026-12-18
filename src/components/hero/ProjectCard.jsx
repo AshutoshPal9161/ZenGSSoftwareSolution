@@ -4,11 +4,11 @@ function ProjectCard({ project }) {
   return (
     <div className="project-card">
       <div className="project-image">
-        <span>Li</span>
+        <img src={project[0]} alt="" />
       </div>
-      <h3>{project[0]}</h3>
-      <p>{project[1]}</p>
-      <small>{project[2]}</small>
+      <h3>{project[1]}</h3>
+      <p>{project[2]}</p>
+      <small>{project[3]}</small>
     </div>
   );
 }

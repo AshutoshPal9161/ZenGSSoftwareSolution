@@ -105,6 +105,9 @@
   position: relative;
   display: grid;
   place-items: center;
+  animation: moveup 0.5s linear forwards;
+  opacity: 0;
+  transform: translateX(100px);
 }
 
 .circle {
@@ -161,6 +164,45 @@
 
 }
 
+
+/*  animation effect start */
+.anim {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: moveup 0.5s linear forwards;
+}
+
+.boldline {
+  animation-delay: 0.5s;
+}
+
+.content {
+  animation-delay: 1s;
+}
+
+.hero-buttons{
+  animation-delay: 1.5s;
+}
+
+.tagline {
+  animation-delay: 2s;
+}
+
+.hero-visual{
+  animation-delay: 3s;
+}
+
+@keyframes moveup {
+  100%{
+    opacity: 1;
+    transform: translateY(0px);
+    transform: translateX(0px);
+  }
+}
+
+
+
+/* animation effect end */
 @keyframes orbit {
   from {
     transform: rotate(0deg);
@@ -307,13 +349,19 @@
 .project-image {
   height: 180px;
   border-radius: 8px;
-  background: linear-gradient(135deg, var(--navy), var(--blue));
+  /* background: linear-gradient(135deg, var(--navy), var(--blue)); */
   display: grid;
   place-items: center;
   margin-bottom: 20px;
   color: white;
   font-size: 60px;
   font-weight: bold;
+}
+
+.project-image img {
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
 }
 
 .project-card small {
