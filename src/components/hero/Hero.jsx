@@ -7,6 +7,7 @@ import ServiceCard from './ServiceCard';
 import CallToAction from './CallToAction';
 import "./Hero.css"
 import TechSection from './techsection/TechSection';
+import CompanyMetric from './companyMetric/CompanyMetric';
 
 
 const services = [
@@ -60,6 +61,9 @@ const jobs = [
     location: "India"
   }
 ];
+
+
+
 
 
 
@@ -185,13 +189,15 @@ function Hero() {
         </div>
       </section>
 
+      <CompanyMetric />
+      <TechSection />
+      
       <section className="section">
         <div className="container">
           <SectionTitle
             subtitle="OUR WORK"
             title="Featured Projects"
           />
-
 
 
           <div className="grid">
@@ -205,7 +211,6 @@ function Hero() {
         </div>
       </section>
 
-      <TechSection />
       <CallToAction />
     </>
   );
