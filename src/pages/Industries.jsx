@@ -3,6 +3,7 @@ import React from 'react'
 import "./pages.css"
 import PageBanner from '../components/hero/PageBanner';
 import Header from '../components/Header';
+import Footer from '../components/Footer';
 
 function Industries() {
     const industries = [
@@ -26,7 +27,7 @@ function Industries() {
             />
 
             <section className="section">
-                <div className="container grid">
+                <div className="container grid1">
                     {industries.map((industry) => (
                         <div className="service-card" key={industry}>
                             <div className="service-icon">◎</div>
@@ -39,6 +40,9 @@ function Industries() {
                     ))}
                 </div>
             </section>
+
+
+            <Footer />
         </>
     );
 }

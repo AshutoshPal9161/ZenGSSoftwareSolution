@@ -9,12 +9,6 @@
   --muted: #69778E;
 }
 
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
 body {
   font-family: Arial, sans-serif;
   color: var(--text);
@@ -81,7 +75,7 @@ a {
     font-size: 11px;
   }
 
-  .grid {
+  .grid1 {
     grid-template-columns: repeat(2, 1fr);
   }
 
@@ -162,7 +156,7 @@ a {
     font-size: 85px;
   }
 
-  .grid {
+  .grid1 {
     grid-template-columns: 1fr;
   }
 

@@ -2,6 +2,7 @@ import React, { useState } from 'react'
 import PageBanner from '../components/hero/PageBanner';
 import "./pages.css"
 import Header from '../components/Header';
+import Footer from '../components/Footer';
 
 function Contact() {
     const [submitted, setSubmitted] = useState(false);
@@ -68,6 +69,10 @@ function Contact() {
                     </form>
                 </div>
             </section>
+
+            {/* footer */}
+                <Footer />
+
         </>
     );
 }

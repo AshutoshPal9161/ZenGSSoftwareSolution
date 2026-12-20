@@ -4,6 +4,7 @@ import PageBanner from '../components/hero/PageBanner';
 import "./pages.css"
 import { Link } from 'react-router';
 import Header from '../components/Header';
+import Footer from '../components/Footer';
 
 function Products() {
     const products = [
@@ -22,7 +23,7 @@ function Products() {
             />
 
             <section className="section">
-                <div className="container grid">
+                <div className="container grid1">
                     {products.map((product) => (
                         <div className="service-card" key={product[0]}>
                             <div className="service-icon">✦</div>
@@ -33,6 +34,7 @@ function Products() {
                     ))}
                 </div>
             </section>
+            <Footer />
         </>
     );
 }

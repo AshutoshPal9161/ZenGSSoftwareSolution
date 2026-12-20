@@ -4,6 +4,7 @@ import PageBanner from '../components/hero/PageBanner';
 
 import "./pages.css"
 import Header from '../components/Header';
+import Footer from '../components/Footer';
 
 const services = [
     ["✳", "AI Development", "Intelligent AI solutions and business automation."],
@@ -26,7 +27,7 @@ function Services() {
 
 
             <section className="section">
-                <div className="container grid">
+                <div className="container grid1">
                     {services.map((service) => (
                         <ServiceCard
                             key={service[1]}
@@ -35,6 +36,7 @@ function Services() {
                     ))}
                 </div>
             </section>
+            <Footer />
         </>
     );
 }

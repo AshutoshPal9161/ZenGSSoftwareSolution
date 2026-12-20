@@ -263,7 +263,7 @@
   color: var(--muted);
 }
 
-.grid {
+.content-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 22px;
@@ -441,7 +441,7 @@
     font-size: 11px;
   }
 
-  .grid {
+  .content-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 
@@ -553,7 +553,7 @@
     padding-top: 2px;
   }
 
-    .grid {
+    .content-grid {
       grid-template-columns: 1fr;
     }
 

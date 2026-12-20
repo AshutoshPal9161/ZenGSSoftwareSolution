@@ -1,21 +1,73 @@
-:root {
-  --navy: #0B1B40;
-  --blue: #087CF0;
-  --orange: #FF9500;
-  --white: #FFFFFF;
-  --light: #F5F8FC;
-  --text: #26344D;
-  --muted: #69778E;
+@import "tailwindcss";
+
+@theme {
+  --color-brand-navy: #0b1b40;
+  --color-brand-orange: #ff9500;
+  --color-light-surface: #ffffff;
+  --color-light-surface-subtle: #f5f8fc;
+  --color-light-outline: #e4eaf2;
+  --color-light-secondary: #0b1b40;
+  --color-light-on-surface: #26344d;
+  --color-light-on-surface-variant: #69778e;
+  --color-light-primary: #087cf0;
+  --color-light-on-primary: #ffffff;
+  --color-light-primary-container: #eaf4ff;
+  --color-light-on-primary-container: #0b1b40;
+  --color-primary-90: #d6e8ff;
+  --color-primary-10: #0667c9;
+  --color-dark-outline: #26344d;
+  --color-dark-surface-container: #26344d;
+  --color-dark-on-surface: #ffffff;
+  --color-dark-on-surface-variant: #c6d2e4;
+  --color-tertiary-90: #e68700;
+
+  --font-headline: Arial, sans-serif;
+  --font-body: Arial, sans-serif;
+
+  --text-display-lg: clamp(2.5rem, 5vw, 3.75rem);
+  --text-display-md: 3rem;
+  --text-headline-lg: 2.25rem;
+  --text-headline-md: 1.5rem;
+  --text-headline-sm: 1.25rem;
+  --text-title-lg: 1.25rem;
+  --text-title-md: 1.125rem;
+  --text-body-lg: 1.125rem;
+  --text-body-md: 1rem;
+  --text-body-sm: 0.875rem;
+  --text-label-lg: 1rem;
+  --text-mono-sm: 0.75rem;
+
+  --spacing-gutter-xs: 0.5rem;
+  --spacing-gutter-sm: 0.75rem;
+  --spacing-gutter-md: 1rem;
+  --spacing-gutter-lg: 1.5rem;
+  --spacing-section-lg: 5rem;
+
 }
 
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
+@layer base {
+  :root {
+    --navy: #0B1B40;
+    --blue: #087CF0;
+    --orange: #FF9500;
+    --white: #FFFFFF;
+    --light: #F5F8FC;
+    --text: #26344D;
+    --muted: #69778E;
+  }
 
-body {
-  font-family: Arial, sans-serif;
-  color: var(--text);
-  background: var(--white);
+  
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: Arial, sans-serif;
+    color: var(--text);
+    background: var(--white);
+  }
+
 }

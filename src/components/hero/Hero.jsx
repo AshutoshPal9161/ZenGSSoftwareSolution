@@ -143,7 +143,7 @@ function Hero() {
             description="Innovative solutions designed to transform your business."
           />
 
-          <div className="grid">
+          <div className="content-grid">
             {services.map((service) => (
               <ServiceCard
                 key={service[1]}
@@ -200,7 +200,7 @@ function Hero() {
           />
 
 
-          <div className="grid">
+          <div className="content-grid">
             {projects.map((project) => (
               <ProjectCard
                 key={project[0]}

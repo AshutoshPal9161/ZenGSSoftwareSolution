@@ -4,6 +4,7 @@ import { Link } from 'react-router';
 import SectionTitle from '../components/hero/SectionTitle';
 import Header from '../components/Header';
 import "./pages.css"
+import Footer from '../components/Footer';
 
 const jobs = [
     {
@@ -52,6 +53,10 @@ function Careers() {
                     ))}
                 </div>
             </section>
+
+
+            {/* footer */}
+            <Footer />
         </>
     );
 }

@@ -1,26 +1,4 @@
 
-:root {
-  --navy: #0B1B40;
-  --blue: #087CF0;
-  --orange: #FF9500;
-  --white: #FFFFFF;
-  --light: #F5F8FC;
-  --text: #26344D;
-  --muted: #69778E;
-}
-
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
-body {
-  font-family: Arial, sans-serif;
-  color: var(--text);
-  background: var(--white);
-}
-
 a {
   text-decoration: none;
   color: inherit;
@@ -103,7 +81,7 @@ a {
   color: var(--muted);
 }
 
-.grid {
+.grid1 {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 22px;
@@ -387,7 +365,7 @@ a {
     font-size: 11px;
   }
 
-  .grid {
+  .grid1 {
     grid-template-columns: repeat(2, 1fr);
   }
 
@@ -460,7 +438,7 @@ a {
 
 
 
-  .grid {
+  .grid1 {
     grid-template-columns: 1fr;
   }
 

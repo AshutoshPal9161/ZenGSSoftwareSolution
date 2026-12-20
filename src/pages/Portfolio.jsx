@@ -4,6 +4,7 @@ import PageBanner from '../components/hero/PageBanner';
 import "./pages.css"
 import ProjectCard from '../components/hero/ProjectCard';
 import Header from '../components/Header';
+import Footer from '../components/Footer';
 
 const projects = [
   ["E-Commerce Platform", "Web Development", "React • Django • MySQL"],
@@ -23,7 +24,7 @@ function Portfolio() {
       />
 
       <section className="section">
-        <div className="container grid">
+        <div className="container grid1">
           {projects.map((project) => (
             <ProjectCard
               key={project[0]}
@@ -32,6 +33,8 @@ function Portfolio() {
           ))}
         </div>
       </section>
+
+      <Footer />
     </>
   );
 }
