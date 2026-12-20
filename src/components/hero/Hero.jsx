@@ -92,12 +92,12 @@ function Hero() {
               businesses grow in the digital world.
             </p>
 
-            <div className=" anim hero-buttons">
-              <Link to="/services" className="primary-button">
+            <div className=" anim hero-buttons flex-col md:flex-row w-full">
+              <Link to="/services" className="primary-button w-full md:w-fit text-center">
                 Explore Services ↗
               </Link>
 
-              <Link to="/contact" className="secondary-button">
+              <Link to="/contact" className="secondary-button w-full md:w-fit text-center">
                 Get in Touch →
               </Link>
             </div>

@@ -43,7 +43,7 @@ function Footer() {
           <Link href="#services" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface" data-design-text-token="body-sm">Digital Transformation</Link>
         </div>
 
-        <div class="col-span-3 flex md:flex-col gap-gutter-sm">
+        <div class="col-span-3 flex flex-col gap-gutter-sm">
           <h3 class="font-headline text-title-md text-dark-on-surface hidden md:block" data-design-text-token="title-md">Contact</h3>
           <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">hello@zengssoftware.com</p>
           <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">+1 (555) 010-2400 </p>
@@ -54,7 +54,7 @@ function Footer() {
       <div class="border-t border-dark-outline">
         <div class="max-w-7xl mx-auto px-10 py-6 flex items-center justify-between">
           <span class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">© 2026 ZenGs Software Solution. All rights reserved.</span>
-          <span class="font-mono text-mono-sm text-dark-on-surface-variant" data-design-text-token="mono-sm">INNOVATE • DEVELOP • GROW</span>
+          <span class="font-mono text-mono-sm text-dark-on-surface-variant hidden md:block" data-design-text-token="mono-sm">INNOVATE • DEVELOP • GROW</span>
         </div>
       </div>
     </footer>

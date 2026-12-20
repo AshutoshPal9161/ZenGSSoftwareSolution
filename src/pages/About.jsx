@@ -28,7 +28,7 @@ function About() {
                 <span className="font-mono text-mono-sm text-light-on-primary-container uppercase" data-design-text-token="mono-sm">ABOUT ZenGs Software Solution</span>
               </div>
 
-              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" className="font-headline text-display-lg text-light-secondary text-balance">Engineering Software That Powers Resilient Businesses</h1>
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" className="font-headline text-3xl md:text-display-lg text-light-secondary text-balance">Engineering Software That Powers Resilient Businesses</h1>
 
               <p className="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
                 Founded on the principles of Innovate, Develop, and Grow, ZenGs Software Solution is a full-cycle IT services and software engineering partner helping organizations modernize operations and ship dependable digital products.
@@ -48,7 +48,7 @@ function About() {
           <div className="grid sm:grid-cols-[40%_60%] lg:grid-col-[50%_50%] w-full max-w-7xl mx-auto px-10  gap-12 py-6">
             <div className="flex flex-col gap-gutter-sm w-full min-w-0 ">
               <span className="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">WHO WE ARE</span>
-              <h2 className="font-headline text-headline-lg text-light-secondary text-balance font-medium" data-design-text-token="headline-lg">
+              <h2 className="font-headline text-3xl md:text-headline-lg text-light-secondary text-balance font-medium" data-design-text-token="headline-lg">
                 A Pragmatic Technology Partner From Architecture to Scale
               </h2>
             </div>
@@ -82,7 +82,7 @@ function About() {
                 OUR MISSION
               </span>
 
-              <h2 className="font-headline text-headline-md text-light-secondary">
+              <h2 className="font-headline text-2xl md:text-headline-md text-light-secondary">
                 Deliver Reliable, High-Impact Software
               </h2>
 
@@ -107,7 +107,7 @@ function About() {
                 OUR VISION
               </span>
 
-              <h2 className="font-headline text-headline-md text-dark-on-surface">
+              <h2 className="font-headline text-2xl md:text-headline-md text-dark-on-surface">
                 Set the Benchmark for Modern IT Partnerships
               </h2>
 
@@ -131,7 +131,7 @@ function About() {
 
             <div className="flex flex-col gap-gutter-sm max-w-2xl">
               <span className="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">CORE VALUES</span>
-              <h2 className="font-headline text-display-md text-light-secondary text-balance" data-design-text-token="display-md">
+              <h2 className="font-headline text-3xl md:text-display-md text-light-secondary text-balance" data-design-text-token="display-md">
                 Principles That Guide Every Sprint
               </h2>
             </div>
@@ -171,12 +171,12 @@ function About() {
             <div className="col-span-7 flex flex-col gap-gutter-lg">
               <div className="flex flex-col gap-gutter-sm">
                 <span className="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">OUR APPROACH</span>
-                <h2 className="font-headline text-headline-lg text-light-secondary text-balance" data-design-text-token="headline-lg">
+                <h2 className="font-headline text-3xl md:text-headline-lg text-light-secondary text-balance" data-design-text-token="headline-lg">
                   Structured Delivery From Discovery to Production
                 </h2>
               </div>
 
-              <div className="grid grid-cols-2 gap-gutter-md items-stretch">
+              <div className="grid md:grid-cols-2 gap-gutter-md items-stretch">
                 <div className="bg-light-surface border border-light-outline rounded-lg p-5 flex flex-col gap-gutter-xs">
                   <span className="material-symbols-outlined text-headline-sm text-light-primary" aria-hidden="true">explore</span>
                   <h3 className="font-headline text-title-md text-light-on-surface mt-1" data-design-text-token="title-md">Discovery &amp; Architecture</h3>
@@ -241,10 +241,10 @@ function About() {
           <div className="max-w-7xl mx-auto px-10 flex flex-col gap-10">
             <div className="flex flex-col gap-gutter-sm max-w-2xl">
               <span className="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">LEADERSHIP TEAM • SAMPLE PROFILES</span>
-              <h2 className="font-headline text-display-md text-light-secondary text-balance" data-design-text-token="display-md">
+              <h2 className="font-headline text-3xl md:text-display-md text-light-secondary text-balance" data-design-text-token="display-md">
                 Guided by Experienced Engineering Leaders
               </h2>
-              <p className="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              <p className="font-body md:text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
                 Sample leadership placeholders representing ZenGs Software Solution&#39;s core technical and delivery functions.
               </p>
             </div>
@@ -292,19 +292,19 @@ function About() {
             <div className="bg-brand-navy rounded-xl p-12 flex flex-col md:flex-row items-center justify-between gap-10">
               <div className="flex flex-col gap-gutter-sm max-w-2xl">
                 <span className="font-mono text-mono-sm text-brand-orange" data-design-text-token="mono-sm">PARTNER WITH US</span>
-                <h2 className="font-headline text-display-md text-dark-on-surface text-balance" data-design-text-token="display-md">
+                <h2 className="font-headline text-3xl md:text-display-md text-dark-on-surface text-balance" data-design-text-token="display-md">
                   Let&#39;s Architect Your Next Digital Initiative
                 </h2>
-                <p className="font-body text-body-lg text-dark-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                <p className="font-body md:text-body-lg text-dark-on-surface-variant text-pretty" data-design-text-token="body-lg">
                   Speak directly with our engineering leadership about your product roadmap, or explore open roles on our team.
                 </p>
               </div>
               <div className="flex flex-col md:flex-row items-center gap-gutter-md border">
-                <Link to="/contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" className="inline-flex items-center justify-center px-6 py-3.5 rounded bg-light-primary text-light-on-primary hover:bg-primary-10 transition-colors duration-state-change w-80 md:w-fit">
+                <Link to="/contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" className="inline-flex items-center justify-center px-6 py-3.5 rounded bg-light-primary text-light-on-primary hover:bg-primary-10 transition-colors duration-state-change  md:w-fit">
                   <span className="font-body text-label-lg text-light-on-primary" data-design-text-token="label-lg">Start a Project</span>
                 </Link>
 
-                <Link to="/careers" className="inline-flex items-center justify-center px-6 py-3.5 rounded bg-brand-orange text-light-secondary hover:bg-tertiary-90 transition-colors duration-state-change w-80 md:w-fit">
+                <Link to="/careers" className="inline-flex items-center justify-center px-6 py-3.5 rounded bg-brand-orange text-light-secondary hover:bg-tertiary-90 transition-colors duration-state-change  md:w-fit">
                   <span className="font-body text-label-lg" data-design-text-token="label-lg">View Careers</span>
                 </Link>
               </div>
