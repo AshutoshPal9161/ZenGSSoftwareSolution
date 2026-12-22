@@ -36,6 +36,8 @@
   --text-body-md: 1rem;
   --text-body-sm: 0.875rem;
   --text-label-lg: 1rem;
+  --text-label-md: 13px;
+  --text-label-sm: 12px;
   --text-mono-sm: 0.75rem;
 
   --spacing-gutter-xs: 0.5rem;
