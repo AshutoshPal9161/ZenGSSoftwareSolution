@@ -43,7 +43,17 @@
   --spacing-gutter-lg: 1.5rem;
   --spacing-section-lg: 5rem;
 
+
+  --font-display: "Manrope", sans-serif;
+  --font-headline: "Manrope", sans-serif;
+  --font-title: "Instrument Sans", sans-serif;
+  --font-body: "Instrument Sans", sans-serif;
+  --font-label: "Instrument Sans", sans-serif;
+  --font-mono: "Fragment Mono", monospace;
+
+
 }
+
 
 @layer base {
   :root {
@@ -54,18 +64,18 @@
     --light: #F5F8FC;
     --text: #26344D;
     --muted: #69778E;
+
   }
 
-  
 
   * {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
+
   }
 
   body {
-    font-family: Arial, sans-serif;
     color: var(--text);
     background: var(--white);
   }
