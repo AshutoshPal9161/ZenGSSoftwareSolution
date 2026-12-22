@@ -28,13 +28,17 @@ function Header() {
 
         <button
           className="menu-button"
+          type="button"
+          aria-label={menu ? 'Close navigation menu' : 'Open navigation menu'}
+          aria-expanded={menu}
+          aria-controls="primary-navigation"
           onClick={() => setMenu(!menu)}
         >
-          {menu ? 'X' : '☰' }
+          {menu ? 'X' : '☰'}
         </button>
 
 
-        <nav className={menu ? "nav active" : "nav"}>
+        <nav id="primary-navigation" className={menu ? "nav active" : "nav"}>
           {links.map(([name, path]) => (
             <NavLink
               key={path}
@@ -46,10 +50,13 @@ function Header() {
           ))}
           <Link
             to="/contact"
-            className="primary-button"
+            className=" bg-light-primary text-light-on-primary p-2 border border-light-on-primary rounded-md"
             onClick={() => setMenu(false)}
           >
-            Let's Talk ↗
+            Let's Talk
+            <span className=" bg-light-primary px-1 font-normal ">
+              ↗
+            </span>
           </Link>
         </nav>
       </div>

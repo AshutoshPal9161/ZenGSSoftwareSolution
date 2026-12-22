@@ -1,10 +1,5 @@
 
 
-a {
-  text-decoration: none;
-  color: inherit;
-}
-
 .container {
   width: 90%;
   max-width: 1200px;
@@ -12,7 +7,7 @@ a {
 }
 
 .header {
-  height: 85px;
+  height: 60px;
   background: white;
   border-bottom: 1px solid #E7ECF3;
   position: sticky;
@@ -174,5 +169,89 @@ a {
 
   .contact-form {
     padding: 20px;
+  }
+}
+
+.menu-button {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #E4EAF2;
+  border-radius: 8px;
+  background: white;
+  color: #0B1B40;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.menu-button:focus-visible {
+  outline: 3px solid #087CF0;
+  outline-offset: 2px;
+}
+
+@media (max-width: 900px) {
+  .header {
+    height: 68px;
+  }
+
+  .navbar {
+    width: calc(100% - 2rem);
+  }
+
+  .menu-button {
+    display: inline-flex;
+  }
+
+  .nav,
+  .header .nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    width: 100vw;
+    max-height: calc(100dvh - 68px);
+    overflow-y: auto;
+    transform: translateX(-50%);
+    padding: 1rem 1.25rem 1.5rem;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.25rem;
+    background: white;
+    border-top: 1px solid #E7ECF3;
+    box-shadow: 0 12px 25px #0B1B4015;
+  }
+
+  .nav.active,
+  .header .nav.active {
+    display: flex;
+  }
+
+  .nav a,
+  .header .nav a {
+    width: 100%;
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    padding: 0.65rem 0.5rem;
+    font-size: 15px;
+  }
+
+  .nav a.active {
+    border-bottom: 0;
+    border-left: 3px solid var(--blue);
+    padding-left: 0.75rem;
+  }
+
+  .nav a:last-child {
+    justify-content: center;
+    margin-top: 0.5rem;
+  }
+}
+
+@media (min-width: 651px) and (max-width: 900px) {
+  .logo img {
+    width: 145px;
   }
 }
