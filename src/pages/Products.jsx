@@ -1,7 +1,4 @@
 import React from 'react'
-
-
-import "./pages.css"
 import { Link } from 'react-router';
 import Header from '../components/Header';
 import Footer from '../components/Footer';
@@ -46,10 +43,10 @@ function Products() {
                             <span className="w-2 h-2 rounded-full bg-brand-orange" aria-hidden="true"></span>
                             <span className="font-mono text-mono-sm text-light-on-primary-container" data-design-text-token="mono-sm">ENTERPRISE PRODUCT SUITE</span>
                         </div>
-                        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" className="font-headline text-[clamp(2.125rem,9vw,3.75rem)] leading-tight text-light-secondary text-balance max-w-4xl">
+                        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" className="font-headline text-headline-md md:text-[clamp(2.125rem,9vw,3.75rem)] leading-tight text-light-secondary text-balance max-w-4xl">
                             Production-Ready Software Platforms Built to Deploy &amp; Customize
                         </h1>
-                        <p className="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+                        <p className="font-body text-body-md md:text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
                             Accelerate time-to-value with our modular enterprise systems—backed by full source customization, Django REST APIs, and dedicated deployment support.
                         </p>
                     </div>
@@ -65,11 +62,11 @@ function Products() {
                         </div>
                         <div className="lg:col-span-6 flex flex-col gap-gutter-md">
                             <span className="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">OPERATIONS &amp; ERP</span>
-                            <h2 className="font-headline text-headline-lg text-light-secondary" data-design-text-token="headline-lg">Business Management System</h2>
-                            <p className="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                            <h2 className="font-headline text-headline-sm md:text-headline-lg text-light-secondary" data-design-text-token="headline-lg">Business Management System</h2>
+                            <p className="font-body text-body-sm md:text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
                                 A unified operations hub combining invoicing, inventory tracking, HR attendance, and executive reporting in one role-based dashboard.
                             </p>
-                            <ul className="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm pt-1">
+                            <ul className="md:grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm pt-1 hidden">
                                 <li className="flex items-center gap-gutter-xs font-body text-body-sm text-light-on-surface"><span className="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">check_circle</span><span data-design-text-token="body-sm">Automated billing &amp; tax</span></li>
                                 <li className="flex items-center gap-gutter-xs font-body text-body-sm text-light-on-surface"><span className="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">check_circle</span><span data-design-text-token="body-sm">Multi-branch inventory</span></li>
                                 <li className="flex items-center gap-gutter-xs font-body text-body-sm text-light-on-surface"><span className="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">check_circle</span><span data-design-text-token="body-sm">Role-based permissions</span></li>
@@ -92,11 +89,11 @@ function Products() {
                     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
                         <div className="lg:col-span-6 flex flex-col gap-gutter-md">
                             <span className="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">DIGITAL COMMERCE</span>
-                            <h2 className="font-headline text-headline-lg text-light-secondary" data-design-text-token="headline-lg">E-Commerce Platform</h2>
-                            <p className="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                            <h2 className="font-headline text-headline-md md:text-headline-lg text-light-secondary" data-design-text-token="headline-lg">E-Commerce Platform</h2>
+                            <p className="font-body text-body-sm md:text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
                                 High-conversion B2B and B2C commerce engine with multi-vendor catalog management, payment gateway orchestration, and order fulfillment tracking.
                             </p>
-                            <ul className="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm pt-1">
+                            <ul className="md:grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm pt-1 hidden">
                                 <li className="flex items-center gap-gutter-xs font-body text-body-sm text-light-on-surface"><span className="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">check_circle</span><span data-design-text-token="body-sm">Omnichannel catalog sync</span></li>
                                 <li className="flex items-center gap-gutter-xs font-body text-body-sm text-light-on-surface"><span className="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">check_circle</span><span data-design-text-token="body-sm">Tiered B2B pricing rules</span></li>
                                 <li className="flex items-center gap-gutter-xs font-body text-body-sm text-light-on-surface"><span className="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">check_circle</span><span data-design-text-token="body-sm">Automated tax &amp; shipping</span></li>
@@ -128,15 +125,15 @@ function Products() {
                                     <div className="p-6 flex flex-col gap-gutter-sm">
                                         <span className="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">CLOUD PORTALS</span>
                                         <h2 className="font-headline text-headline-md text-light-secondary" data-design-text-token="headline-md">Custom Web Applications</h2>
-                                        <p className="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                                        <p className="font-body text-body-sm md:text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
                                             Bespoke React.js and Django web portals engineered for client onboarding, compliance workflows, and real-time operational visibility.
                                         </p>
                                     </div>
                             </div>
                             <footer className="px-6 py-4 border-t border-light-outline bg-light-surface flex items-center justify-between">
-                                <a href="#contact" className="inline-flex items-center justify-center px-5 py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-primary-10 transition-colors">
+                                <Link to="/contact" className="inline-flex items-center justify-center px-5 py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-primary-10 transition-colors w-full md:w-fit">
                                     <span className="font-body text-label-md" data-design-text-token="label-md">Enquire About Web Apps</span>
-                                </a>
+                                </Link>
                             </footer>
                         </article>
 
@@ -146,13 +143,13 @@ function Products() {
                                     <div className="p-6 flex flex-col gap-gutter-sm">
                                         <span className="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">TAILORED SYSTEMS</span>
                                         <h2 className="font-headline text-headline-md text-light-secondary" data-design-text-token="headline-md">Software Solutions</h2>
-                                        <p className="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                                        <p className="font-body text-body-sm md:text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
                                             Modular middleware, automated data connectors, and AI-enabled desktop or cloud tools built to bridge legacy and modern infrastructure.
                                         </p>
                                     </div>
                             </div>
                             <footer className="px-6 py-4 border-t border-light-outline bg-light-surface flex items-center justify-between">
-                                <a href="#contact" className="inline-flex items-center justify-center px-5 py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-primary-10 transition-colors">
+                                <a href="#contact" className="inline-flex items-center justify-center px-5 py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-primary-10 transition-colors w-full md:w-fit">
                                     <span className="font-body text-label-md" data-design-text-token="label-md">Enquire About Software</span>
                                 </a>
                             </footer>
