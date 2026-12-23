@@ -26,6 +26,7 @@
 
   --text-display-lg: clamp(2.5rem, 5vw, 3.75rem);
   --text-display-md: 3rem;
+  --text-display-sm: 1.5rem;
   --text-headline-lg: 2.25rem;
   --text-headline-md: 1.5rem;
   --text-headline-sm: 1.25rem;
