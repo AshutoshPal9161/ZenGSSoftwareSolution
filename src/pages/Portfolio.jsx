@@ -1,8 +1,6 @@
 import React from 'react'
 
 
-import "./pages.css"
-
 import Header from '../components/Header';
 import Footer from '../components/Footer';
 
@@ -47,31 +45,31 @@ function Portfolio() {
               <span className="font-mono text-mono-sm text-light-on-primary-container" data-design-text-token="mono-sm">SAMPLE CASE STUDIES • PORTFOLIO</span>
             </div>
 
-            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" className="font-headline text-[clamp(2.125rem,9vw,3.75rem)] leading-tight text-light-secondary text-balance max-w-4xl">
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" className="font-headline text-headline-md md:text-[clamp(2.125rem,9vw,3.75rem)] leading-tight text-light-secondary text-balance max-w-4xl">
               Engineering Outcomes Across Industries
             </h1>
 
-            <p className="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+            <p className="font-body text-body-md md:text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
               Explore representative software, AI, and web platform engagements illustrating our architecture and delivery standards.
             </p>
 
             <div role="tablist" aria-label="Filter projects by category" className="flex flex-wrap items-center gap-gutter-sm pt-2">
-              <button type="button" data-filter="all" className="filter-btn px-4 py-2 rounded-full bg-light-primary text-light-on-primary font-body text-label-md transition-colors">
-                <span data-design-text-token="label-md">All Projects</span>
+              <button type="button" data-filter="all" className="filter-btn px-4 py-2 rounded-full bg-light-primary text-light-on-primary font-body text-label-sm md:text-label-md transition-colors">
+                <span data-design-text-token="label-md">All </span>
               </button>
-              <button type="button" data-filter="finance" className="filter-btn px-4 py-2 rounded-full bg-light-surface border border-light-outline text-light-on-surface hover:border-brand-blue font-body text-label-md transition-colors">
+              <button type="button" data-filter="finance" className="filter-btn px-4 py-2 rounded-full bg-light-surface border border-light-outline text-light-on-surface hover:border-brand-blue font-body text-label-sm md:text-label-md transition-colors">
                 <span data-design-text-token="label-md">Finance</span>
               </button>
-              <button type="button" data-filter="healthcare" className="filter-btn px-4 py-2 rounded-full bg-light-surface border border-light-outline text-light-on-surface hover:border-brand-blue font-body text-label-md transition-colors">
+              <button type="button" data-filter="healthcare" className="filter-btn px-4 py-2 rounded-full bg-light-surface border border-light-outline text-light-on-surface hover:border-brand-blue font-body text-label-sm md:text-label-md transition-colors">
                 <span data-design-text-token="label-md">Healthcare</span>
               </button>
-              <button type="button" data-filter="ecommerce" className="filter-btn px-4 py-2 rounded-full bg-light-surface border border-light-outline text-light-on-surface hover:border-brand-blue font-body text-label-md transition-colors">
+              <button type="button" data-filter="ecommerce" className="filter-btn px-4 py-2 rounded-full bg-light-surface border border-light-outline text-light-on-surface hover:border-brand-blue font-body text-label-sm md:text-label-md transition-colors">
                 <span data-design-text-token="label-md">E-Commerce</span>
               </button>
-              <button type="button" data-filter="education" className="filter-btn px-4 py-2 rounded-full bg-light-surface border border-light-outline text-light-on-surface hover:border-brand-blue font-body text-label-md transition-colors">
+              <button type="button" data-filter="education" className="filter-btn px-4 py-2 rounded-full bg-light-surface border border-light-outline text-light-on-surface hover:border-brand-blue font-body text-label-sm md:text-label-md transition-colors">
                 <span data-design-text-token="label-md">Education</span>
               </button>
-              <button type="button" data-filter="realestate" className="filter-btn px-4 py-2 rounded-full bg-light-surface border border-light-outline text-light-on-surface hover:border-brand-blue font-body text-label-md transition-colors">
+              <button type="button" data-filter="realestate" className="filter-btn px-4 py-2 rounded-full bg-light-surface border border-light-outline text-light-on-surface hover:border-brand-blue font-body text-label-sm md:text-label-md transition-colors">
                 <span data-design-text-token="label-md">Real Estate</span>
               </button>
             </div>
@@ -88,7 +86,7 @@ function Portfolio() {
                 <img src="images/image_1.png" alt="FinCore Ledger Platform preview" className="w-full h-52 object-cover border-b border-light-outline" />
                   <div className="p-6 flex flex-col gap-gutter-sm">
                     <span className="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">FINANCE • SAMPLE PROJECT</span>
-                    <h2 className="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">FinCore Ledger Platform</h2>
+                    <h2 className="font-headline text-title-md md:text-title-lg text-light-on-surface" data-design-text-token="title-lg">FinCore Ledger Platform</h2>
                     <p className="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
                       Multi-currency settlement and automated reconciliation engine with audit logging.
                     </p>
@@ -100,7 +98,7 @@ function Portfolio() {
                   </div>
               </div>
               <footer className="px-6 py-4 border-t border-light-outline">
-                <a href="#project-fincore" className="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:text-primary-10">
+                <a href="#project-fincore" className="inline-flex items-center gap-gutter-xs font-body text-label-md md:text-label-lg text-light-primary hover:text-primary-10">
                   <span data-design-text-token="label-lg">View Project</span>
                   <span className="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
                 </a>
@@ -113,7 +111,7 @@ function Portfolio() {
                 <img src="images/image_2.png" alt="MedFlow Clinical Suite preview" className="w-full h-52 object-cover border-b border-light-outline" />
                   <div className="p-6 flex flex-col gap-gutter-sm">
                     <span className="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">HEALTHCARE • SAMPLE PROJECT</span>
-                    <h2 className="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">MedFlow Clinical Suite</h2>
+                    <h2 className="font-headline text-title-md md:text-title-lg text-light-on-surface" data-design-text-token="title-lg">MedFlow Clinical Suite</h2>
                     <p className="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
                       AI-assisted patient intake, diagnostic scheduling, and clinical triage portal.
                     </p>
@@ -125,7 +123,7 @@ function Portfolio() {
                   </div>
               </div>
               <footer className="px-6 py-4 border-t border-light-outline">
-                <a href="#project-medflow" className="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:text-primary-10">
+                <a href="#project-medflow" className="inline-flex items-center gap-gutter-xs font-body text-label-md md:text-label-lg text-light-primary hover:text-primary-10">
                   <span data-design-text-token="label-lg">View Project</span>
                   <span className="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
                 </a>
@@ -138,7 +136,7 @@ function Portfolio() {
                 <img src="images/image_3.png" alt="RetailPulse Commerce Cloud preview" className="w-full h-52 object-cover border-b border-light-outline" />
                   <div className="p-6 flex flex-col gap-gutter-sm">
                     <span className="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">E-COMMERCE • SAMPLE PROJECT</span>
-                    <h2 className="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">RetailPulse Commerce Cloud</h2>
+                    <h2 className="font-headline text-title-md md:text-title-lg text-light-on-surface" data-design-text-token="title-lg">RetailPulse Commerce Cloud</h2>
                     <p className="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
                       Omnichannel inventory sync, B2B checkout, and warehouse fulfillment telemetry.
                     </p>
@@ -150,7 +148,7 @@ function Portfolio() {
                   </div>
               </div>
               <footer className="px-6 py-4 border-t border-light-outline">
-                <a href="#project-retailpulse" className="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:text-primary-10">
+                <a href="#project-retailpulse" className="inline-flex items-center gap-gutter-xs font-body text-label-md md:text-label-lg text-light-primary hover:text-primary-10">
                   <span data-design-text-token="label-lg">View Project</span>
                   <span className="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
                 </a>
@@ -163,7 +161,7 @@ function Portfolio() {
                 <img src="images/image_4.png" alt="EduFlow Campus Portal preview" className="w-full h-52 object-cover border-b border-light-outline" />
                   <div className="p-6 flex flex-col gap-gutter-sm">
                     <span className="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">EDUCATION • SAMPLE PROJECT</span>
-                    <h2 className="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">EduFlow Campus Portal</h2>
+                    <h2 className="font-headline text-title-md md:text-title-lg text-light-on-surface" data-design-text-token="title-lg">EduFlow Campus Portal</h2>
                     <p className="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
                       Unified student enrollment, course delivery, and automated grading analytics.
                     </p>
@@ -175,7 +173,7 @@ function Portfolio() {
                   </div>
               </div>
               <footer className="px-6 py-4 border-t border-light-outline">
-                <a href="#project-eduflow" className="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:text-primary-10">
+                <a href="#project-eduflow" className="inline-flex items-center gap-gutter-xs font-body text-label-md md:text-label-lg text-light-primary hover:text-primary-10">
                   <span data-design-text-token="label-lg">View Project</span>
                   <span className="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
                 </a>
@@ -185,10 +183,10 @@ function Portfolio() {
             {/* <!-- Project 5 --> */}
             <article data-category="realestate" data-component-id="card-action" data-component-type="card" data-component-variant="action" className="project-card h-full bg-light-surface border border-light-outline rounded-lg overflow-hidden shadow-sm flex flex-col justify-between">
               <div>
-                <img src="images/image_5.png" alt="PropGrid Asset Suite preview" className="w-full h-52 object-cover border-b border-light-outline" />
+                <img src="images/image_3.png" alt="PropGrid Asset Suite preview" className="w-full h-52 object-cover border-b border-light-outline" />
                   <div className="p-6 flex flex-col gap-gutter-sm">
                     <span className="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">REAL ESTATE • SAMPLE PROJECT</span>
-                    <h2 className="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">PropGrid Asset Suite</h2>
+                    <h2 className="font-headline text-title-md md:text-title-lg text-light-on-surface" data-design-text-token="title-lg">PropGrid Asset Suite</h2>
                     <p className="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
                       Commercial lease management, tenant billing, and portfolio yield analytics.
                     </p>
@@ -200,7 +198,7 @@ function Portfolio() {
                   </div>
               </div>
               <footer className="px-6 py-4 border-t border-light-outline">
-                <a href="#project-propgrid" className="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:text-primary-10">
+                <a href="#project-propgrid" className="inline-flex items-center gap-gutter-xs font-body text-label-md md:text-label-lg text-light-primary hover:text-primary-10">
                   <span data-design-text-token="label-lg">View Project</span>
                   <span className="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
                 </a>
@@ -210,10 +208,10 @@ function Portfolio() {
             {/* <!-- Project 6 --> */}
             <article data-category="finance" data-component-id="card-action" data-component-type="card" data-component-variant="action" className="project-card h-full bg-light-surface border border-light-outline rounded-lg overflow-hidden shadow-sm flex flex-col justify-between">
               <div>
-                <img src="images/image_6.png" alt="OpsCore Enterprise Suite preview" className="w-full h-52 object-cover border-b border-light-outline" />
+                <img src="images/image_4.png" alt="OpsCore Enterprise Suite preview" className="w-full h-52 object-cover border-b border-light-outline" />
                   <div className="p-6 flex flex-col gap-gutter-sm">
                     <span className="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">ENTERPRISE • SAMPLE PROJECT</span>
-                    <h2 className="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">OpsCore Enterprise Hub</h2>
+                    <h2 className="font-headline text-title-md md:text-title-lg text-light-on-surface" data-design-text-token="title-lg">OpsCore Enterprise Hub</h2>
                     <p className="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
                       Internal resource planning, vendor procurement, and executive reporting suite.
                     </p>
@@ -225,7 +223,7 @@ function Portfolio() {
                   </div>
               </div>
               <footer className="px-6 py-4 border-t border-light-outline">
-                <a href="#project-opscore" className="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:text-primary-10">
+                <a href="#project-opscore" className="inline-flex items-center gap-gutter-xs font-body text-label-md md:text-label-lg text-light-primary hover:text-primary-10">
                   <span data-design-text-token="label-lg">View Project</span>
                   <span className="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
                 </a>
