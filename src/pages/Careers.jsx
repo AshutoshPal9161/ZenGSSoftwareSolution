@@ -61,21 +61,21 @@ function Careers() {
                         <div className="lg:col-span-7 flex flex-col gap-gutter-md">
                             <div className="inline-flex items-center gap-gutter-sm self-start px-3.5 py-1.5 rounded-full bg-light-primary-container border border-primary-90">
                                 <span className="w-2 h-2 rounded-full bg-brand-orange" aria-hidden="true"></span>
-                                <span className="font-mono text-mono-sm text-light-on-primary-container" data-design-text-token="mono-sm">CAREERS AT LALA INFOTECH</span>
+                                <span className="font-mono text-mono-sm text-light-on-primary-container" data-design-text-token="mono-sm">CAREERS AT ZENGS SOFTWARE </span>
                             </div>
                             <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" className="font-headline text-[clamp(2.125rem,9vw,3.75rem)] leading-tight text-light-secondary text-balance">
                                 Build Meaningful Software With Engineers Who Care About Craft
                             </h1>
-                            <p className="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+                            <p className="font-body text-body-md md:text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
                                 Join a collaborative engineering culture where autonomy, clean architecture, and continuous learning come together.
                             </p>
                             <div className="pt-2">
                                 <a href="#openings" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" className="inline-flex items-center justify-center px-6 py-3.5 rounded bg-light-primary text-light-on-primary hover:bg-primary-10 transition-colors">
-                                    <span className="font-body text-label-lg" data-design-text-token="label-lg">View Open Positions</span>
+                                    <span className="font-body text-label-md md:text-label-lg" data-design-text-token="label-lg">View Open Positions</span>
                                 </a>
                             </div>
                         </div>
-                        <div className="lg:col-span-5">
+                        <div className="lg:col-span-5 hidden md:block">
                             <div className="bg-light-surface border border-light-outline rounded-xl p-3 shadow-sm">
                                 <img src="images/image_1.png" alt="Lala Infotech engineering team collaborating" className="w-full h-auto rounded-lg object-cover" />
                             </div>
@@ -88,33 +88,33 @@ function Careers() {
                     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
                         <div className="lg:col-span-5 flex flex-col gap-gutter-sm">
                             <span className="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">CULTURE &amp; BENEFITS</span>
-                            <h2 className="font-headline text-headline-lg text-light-secondary text-balance" data-design-text-token="headline-lg">
+                            <h2 className="font-headline text-headline-lg text-light-secondary text-balance hidden md:block" data-design-text-token="headline-lg">
                                 Why Work With Lala Infotech
                             </h2>
-                            <p className="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                            <p className="font-body text-body-md text-light-on-surface-variant text-pretty hidden md:block" data-design-text-token="body-md">
                                 We invest in senior mentorship, calm sprint cadences, and modern tooling so you can do your best engineering work.
                             </p>
                         </div>
-                        <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                        <div className="lg:col-span-7 grid grid-cols-2 sm:grid-cols-2 gap-gutter-md">
                             <div className="bg-light-surface-subtle border border-light-outline rounded-lg p-5 flex flex-col gap-gutter-xs">
                                 <span className="material-symbols-outlined text-headline-sm text-light-primary" aria-hidden="true">laptop_mac</span>
                                 <h3 className="font-headline text-title-md text-light-on-surface mt-1" data-design-text-token="title-md">Hybrid &amp; Flexible Hours</h3>
-                                <p className="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Core collaboration windows with deep-work flexibility.</p>
+                                <p className="font-body text-body-sm text-light-on-surface-variant hidden md:block" data-design-text-token="body-sm">Core collaboration windows with deep-work flexibility.</p>
                             </div>
                             <div className="bg-light-surface-subtle border border-light-outline rounded-lg p-5 flex flex-col gap-gutter-xs">
                                 <span className="material-symbols-outlined text-headline-sm text-light-primary" aria-hidden="true">school</span>
                                 <h3 className="font-headline text-title-md text-light-on-surface mt-1" data-design-text-token="title-md">Learning &amp; Certifications</h3>
-                                <p className="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Annual budget for cloud, AI, and engineering courses.</p>
+                                <p className="font-body text-body-sm text-light-on-surface-variant hidden md:block" data-design-text-token="body-sm">Annual budget for cloud, AI, and engineering courses.</p>
                             </div>
                             <div className="bg-light-surface-subtle border border-light-outline rounded-lg p-5 flex flex-col gap-gutter-xs">
                                 <span className="material-symbols-outlined text-headline-sm text-light-primary" aria-hidden="true">health_and_safety</span>
                                 <h3 className="font-headline text-title-md text-light-on-surface mt-1" data-design-text-token="title-md">Comprehensive Health Cover</h3>
-                                <p className="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Medical coverage and wellness support for you and family.</p>
+                                <p className="font-body text-body-sm text-light-on-surface-variant hidden md:block" data-design-text-token="body-sm">Medical coverage and wellness support for you and family.</p>
                             </div>
                             <div className="bg-light-surface-subtle border border-light-outline rounded-lg p-5 flex flex-col gap-gutter-xs">
                                 <span className="material-symbols-outlined text-headline-sm text-light-primary" aria-hidden="true">trending_up</span>
                                 <h3 className="font-headline text-title-md text-light-on-surface mt-1" data-design-text-token="title-md">Clear Growth Tracks</h3>
-                                <p className="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Transparent IC and architecture leadership progression.</p>
+                                <p className="font-body text-body-sm text-light-on-surface-variant hidden md:block" data-design-text-token="body-sm">Transparent IC and architecture leadership progression.</p>
                             </div>
                         </div>
                     </div>
@@ -150,7 +150,7 @@ function Careers() {
                                 <div className="flex flex-col gap-gutter-xs max-w-2xl">
                                     <div className="flex flex-col sm:flex-row sm:items-center gap-gutter-sm">
                                         <h3 className="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Senior Full-Stack Engineer (React &amp; Django)</h3>
-                                        <span className="px-2.5 py-0.5 rounded-full bg-light-primary-container text-light-primary font-mono text-mono-sm" data-design-text-token="mono-sm">Full-Time</span>
+                                        <span className="px-2.5 py-0.5 rounded-full bg-light-primary-container text-light-primary font-mono text-mono-sm w-fit" data-design-text-token="mono-sm">Full-Time</span>
                                     </div>
                                     <p className="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
                                         Location: Hybrid / Remote • Experience: 4+ Years
@@ -168,7 +168,7 @@ function Careers() {
                                 <div className="flex flex-col gap-gutter-xs max-w-2xl">
                                     <div className="flex flex-col sm:flex-row sm:items-center gap-gutter-sm">
                                         <h3 className="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Applied AI / ML Engineer</h3>
-                                        <span className="px-2.5 py-0.5 rounded-full bg-light-primary-container text-light-primary font-mono text-mono-sm" data-design-text-token="mono-sm">Full-Time</span>
+                                        <span className="px-2.5 py-0.5 rounded-full bg-light-primary-container text-light-primary font-mono text-mono-sm w-fit" data-design-text-token="mono-sm">Full-Time</span>
                                     </div>
                                     <p className="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
                                         Location: On-site / Hybrid • Experience: 3+ Years
@@ -186,7 +186,7 @@ function Careers() {
                                 <div className="flex flex-col gap-gutter-xs max-w-2xl">
                                     <div className="flex flex-col sm:flex-row sm:items-center gap-gutter-sm">
                                         <h3 className="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Mobile Application Developer (React Native)</h3>
-                                        <span className="px-2.5 py-0.5 rounded-full bg-light-primary-container text-light-primary font-mono text-mono-sm" data-design-text-token="mono-sm">Full-Time</span>
+                                        <span className="px-2.5 py-0.5 rounded-full bg-light-primary-container text-light-primary font-mono text-mono-sm w-fit" data-design-text-token="mono-sm">Full-Time</span>
                                     </div>
                                     <p className="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
                                         Location: Remote • Experience: 2–4 Years
