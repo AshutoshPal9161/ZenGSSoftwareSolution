@@ -4,33 +4,36 @@ import Header from '../components/Header';
 import Footer from '../components/Footer';
 
 function Products() {
-    const products = [
-        ["Business Management System", "Manage business operations in one place."],
-        ["E-Commerce Platform", "Build and manage online shopping experiences."],
-        ["Custom Web Applications", "Digital tools designed for specific workflows."]
-    ];
+
+    const services = [
+        {
+            id: 1,
+            category: "CLOUD PORTALS",
+            title: "Custom Web Applications",
+            description:
+                "Bespoke React.js and Django web portals engineered for client onboarding, compliance workflows, and real-time operational visibility.",
+            image: "images/image_3.png",
+            imageAlt: "Custom Web Applications interface preview",
+            buttonText: "Enquire About Web Apps",
+            buttonLink: "/contact",
+        },
+        {
+            id: 2,
+            category: "TAILORED SYSTEMS",
+            title: "Software Solutions",
+            description:
+                "Modular middleware, automated data connectors, and AI-enabled desktop or cloud tools built to bridge legacy and modern infrastructure.",
+            image: "images/image_4.png",
+            imageAlt: "Enterprise Software Solutions interface preview",
+            buttonText: "Enquire About Software",
+            buttonLink: "/contact",
+        },
+    ];;
 
     return (
         <>
             <Header />
-            {/* <PageBanner
-                subtitle="OUR PRODUCTS"
-                title="Digital Products That Make Work Easier"
-                description="Explore software products and digital platforms from ZenGs Software Solution."
-            />
 
-            <section classNameName="section">
-                <div classNameName="container grid1">
-                    {products.map((product) => (
-                        <div classNameName="service-card" key={product[0]}>
-                            <div classNameName="service-icon">✦</div>
-                            <h3>{product[0]}</h3>
-                            <p>{product[1]}</p>
-                            <Link to="/contact">Enquire Now →</Link>
-                        </div>
-                    ))}
-                </div>
-            </section> */}
 
             {/* main section  */}
 
@@ -119,41 +122,45 @@ function Products() {
                 {/* <!-- Products 3 & 4: Custom Web Applications & Software Solutions --> */}
                 <section className="bg-light-surface py-12 md:py-16 border-b border-light-outline">
                     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
-                        <article className="h-full bg-light-surface-subtle border border-light-outline rounded-lg overflow-hidden shadow-sm flex flex-col justify-between">
-                            <div className="flex flex-col">
-                                <img src="images/image_3.png" alt="Custom Web Applications interface preview" className="w-full h-56 object-cover border-b border-light-outline" />
-                                    <div className="p-6 flex flex-col gap-gutter-sm">
-                                        <span className="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">CLOUD PORTALS</span>
-                                        <h2 className="font-headline text-headline-md text-light-secondary" data-design-text-token="headline-md">Custom Web Applications</h2>
-                                        <p className="font-body text-body-sm md:text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
-                                            Bespoke React.js and Django web portals engineered for client onboarding, compliance workflows, and real-time operational visibility.
-                                        </p>
-                                    </div>
-                            </div>
-                            <footer className="px-6 py-4 border-t border-light-outline bg-light-surface flex items-center justify-between">
-                                <Link to="/contact" className="inline-flex items-center justify-center px-5 py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-primary-10 transition-colors w-full md:w-fit">
-                                    <span className="font-body text-label-md" data-design-text-token="label-md">Enquire About Web Apps</span>
-                                </Link>
-                            </footer>
-                        </article>
+                        {services.map((service) => (
+                            <article
+                                key={service.id}
+                                className="h-full bg-light-surface-subtle border border-light-outline rounded-lg overflow-hidden shadow-sm flex flex-col justify-between"
+                            >
+                                <div className="flex flex-col">
+                                    <img
+                                        src={service.image}
+                                        alt={service.imageAlt}
+                                        className="w-full h-56 object-cover border-b border-light-outline"
+                                    />
 
-                        <article className="h-full bg-light-surface-subtle border border-light-outline rounded-lg overflow-hidden shadow-sm flex flex-col justify-between">
-                            <div className="flex flex-col">
-                                <img src="images/image_4.png" alt="Enterprise Software Solutions interface preview" className="w-full h-56 object-cover border-b border-light-outline" />
                                     <div className="p-6 flex flex-col gap-gutter-sm">
-                                        <span className="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">TAILORED SYSTEMS</span>
-                                        <h2 className="font-headline text-headline-md text-light-secondary" data-design-text-token="headline-md">Software Solutions</h2>
-                                        <p className="font-body text-body-sm md:text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
-                                            Modular middleware, automated data connectors, and AI-enabled desktop or cloud tools built to bridge legacy and modern infrastructure.
+                                        <span className="font-mono text-mono-sm text-light-primary">
+                                            {service.category}
+                                        </span>
+
+                                        <h2 className="font-headline text-headline-md text-light-secondary">
+                                            {service.title}
+                                        </h2>
+
+                                        <p className="font-body text-body-sm md:text-body-md text-light-on-surface-variant text-pretty">
+                                            {service.description}
                                         </p>
                                     </div>
-                            </div>
-                            <footer className="px-6 py-4 border-t border-light-outline bg-light-surface flex items-center justify-between">
-                                <a href="#contact" className="inline-flex items-center justify-center px-5 py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-primary-10 transition-colors w-full md:w-fit">
-                                    <span className="font-body text-label-md" data-design-text-token="label-md">Enquire About Software</span>
-                                </a>
-                            </footer>
-                        </article>
+                                </div>
+
+                                <footer className="px-6 py-4 border-t border-light-outline bg-light-surface flex items-center justify-between">
+                                    <Link
+                                        to={service.buttonLink}
+                                        className="inline-flex items-center justify-center px-5 py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-primary-10 transition-colors w-full md:w-fit"
+                                    >
+                                        <span className="font-body text-label-md">
+                                            {service.buttonText}
+                                        </span>
+                                    </Link>
+                                </footer>
+                            </article>
+                        ))}
                     </div>
                 </section>
 

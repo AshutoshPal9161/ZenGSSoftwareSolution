@@ -2,6 +2,258 @@ import React from 'react'
 import { Link } from 'react-router'
 
 const Hero = () => {
+
+
+    const serviceCards = [
+        {
+            id: 1,
+            title: "AI Development",
+            subtitle: "Applied ML & LLM Automation",
+            icon: "psychology",
+            description:
+                "Custom machine learning models, intelligent document workflows, and retrieval-augmented enterprise assistants.",
+            linkText: "Explore AI Solutions",
+            link: "#services-ai",
+        },
+        {
+            id: 2,
+            title: "Software Development",
+            subtitle: "Custom Enterprise Systems",
+            icon: "terminal",
+            description:
+                "High-throughput backend platforms, ERP integrations, and mission-critical software tailored to your operations.",
+            linkText: "Explore Custom Software",
+            link: "#services-software",
+        },
+        {
+            id: 3,
+            title: "Web Development",
+            subtitle: "Modern Web Applications",
+            icon: "language",
+            description:
+                "Fast, accessible React web applications, customer portals, and SaaS dashboards built with clean API architecture.",
+            linkText: "Explore Web Platforms",
+            link: "#services-web",
+        },
+        {
+            id: 4,
+            title: "Mobile App Development",
+            subtitle: "iOS, Android & Cross-Platform",
+            icon: "smartphone",
+            description:
+                "Responsive native and cross-platform mobile apps engineered for smooth performance, offline sync, and security.",
+            linkText: "Explore Mobile Apps",
+            link: "#services-mobile",
+        },
+        {
+            id: 5,
+            title: "IT Consulting",
+            subtitle: "Architecture & Advisory",
+            icon: "architecture",
+            description:
+                "Technical audits, cloud cost optimization, security roadmaps, and pragmatic technology selection for leadership teams.",
+            linkText: "Explore Advisory",
+            link: "#services-consulting",
+        },
+        {
+            id: 6,
+            title: "Digital Transformation",
+            subtitle: "Cloud & Legacy Modernization",
+            icon: "cloud_done",
+            description:
+                "Structured migration of legacy systems to cloud-native microservices, automated CI/CD, and unified data pipelines.",
+            linkText: "Explore Modernization",
+            link: "#services-transformation",
+        },
+    ];
+
+
+
+
+    const companyStats = [
+        {
+            id: 1,
+            value: "120+",
+            label: "Projects Delivered",
+            color: "text-dark-on-surface",
+        },
+        {
+            id: 2,
+            value: "98%",
+            label: "Client Retention Rate",
+            color: "text-brand-orange",
+        },
+        {
+            id: 3,
+            value: "50+",
+            label: "Engineers & Architects",
+            color: "text-dark-on-surface",
+        },
+        {
+            id: 4,
+            value: "8+",
+            label: "Core Industry Verticals",
+            color: "text-dark-on-surface",
+        },
+    ];
+
+
+
+    const projects = [
+        {
+            id: 1,
+            category: "FINANCE",
+            type: "SAMPLE CASE STUDY",
+            title: "FinCore Ledger Platform",
+            image: "images/image_2.png",
+            imageAlt: "FinCore Ledger Platform interface",
+            description:
+                "Multi-currency settlement and automated reconciliation platform built with Django REST Framework, React, and MySQL.",
+            linkText: "View Project",
+            link: "#project-fincore",
+        },
+        {
+            id: 2,
+            category: "HEALTHCARE",
+            type: "SAMPLE CASE STUDY",
+            title: "MedFlow Clinical Suite",
+            image: "images/image_3.png",
+            imageAlt: "MedFlow Clinical Operations interface",
+            description:
+                "Patient intake automation, diagnostic scheduling, and AI-assisted triage workflows for multi-clinic networks.",
+            linkText: "View Project",
+            link: "#project-medflow",
+        },
+        {
+            id: 3,
+            category: "E-COMMERCE",
+            type: "SAMPLE CASE STUDY",
+            title: "RetailPulse Commerce Cloud",
+            image: "images/image_4.png",
+            imageAlt: "RetailPulse Omnichannel Commerce interface",
+            description:
+                "Unified inventory synchronization, B2B checkout, and real-time order telemetry across regional warehouses.",
+            linkText: "View Project",
+            link: "#project-retailpulse",
+        },
+    ];
+
+
+
+    const industries = [
+        {
+            id: 1,
+            icon: "local_hospital",
+            title: "Healthcare",
+        },
+        {
+            id: 2,
+            icon: "school",
+            title: "Education",
+        },
+        {
+            id: 3,
+            icon: "account_balance",
+            title: "Finance",
+        },
+        {
+            id: 4,
+            icon: "shopping_bag",
+            title: "E-Commerce",
+        },
+        {
+            id: 5,
+            icon: "apartment",
+            title: "Real Estate",
+        },
+        {
+            id: 6,
+            icon: "precision_manufacturing",
+            title: "Manufacturing",
+        },
+        {
+            id: 7,
+            icon: "rocket_launch",
+            title: "Startups",
+        },
+        {
+            id: 8,
+            icon: "business_center",
+            title: "Professional Services",
+        },
+    ];
+
+
+    const whyChooseUs = [
+        {
+            id: 1,
+            icon: "verified_user",
+            title: "Security-First Design",
+            description:
+                "Role-based access, encrypted pipelines, and OWASP-aligned code reviews from day one.",
+        },
+        {
+            id: 2,
+            icon: "groups",
+            title: "Senior Delivery Pods",
+            description:
+                "Cross-functional engineers, architects, and QA specialists aligned to your roadmap.",
+        },
+        {
+            id: 3,
+            icon: "speed",
+            title: "Predictable Sprints",
+            description:
+                "Transparent weekly demos, clear milestone tracking, and zero surprise handoffs.",
+        },
+        {
+            id: 4,
+            icon: "hub",
+            title: "Maintainable Codebases",
+            description:
+                "Modular React and Django architectures documented for smooth internal team ownership.",
+        },
+    ];
+
+
+    const technologyStack = [
+        {
+            id: 1,
+            category: "FRONTEND & MOBILE",
+            technologies: [
+                "React.js",
+                "Next.js",
+                "TypeScript",
+                "React Native",
+                "Flutter",
+            ],
+        },
+        {
+            id: 2,
+            category: "BACKEND & DATABASES",
+            technologies: [
+                "Python",
+                "Django REST Framework",
+                "Node.js",
+                "MySQL",
+                "PostgreSQL",
+            ],
+        },
+        {
+            id: 3,
+            category: "AI, CLOUD & DEVOPS",
+            technologies: [
+                "PyTorch",
+                "LLM Pipelines",
+                "AWS",
+                "Docker",
+                "Kubernetes",
+            ],
+        },
+    ];
+
+
+
     return (
         <>
             <main id="home" className="flex-1">
@@ -90,150 +342,60 @@ const Hero = () => {
                         </div>
 
                         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
-                            {/* <!-- 1. AI Development --> */}
-                            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" className="h-full bg-light-surface border border-light-outline rounded-lg p-6 shadow-sm hover:border-brand-blue transition-colors duration-state-change flex flex-col justify-between gap-gutter-md">
-                                <div className="flex flex-col gap-gutter-md">
-                                    <header className="flex items-start justify-between gap-gutter-md">
-                                        <div className="flex flex-col gap-gutter-xs">
-                                            <h3 className="font-headline text-title-md md:text-title-lg text-light-on-surface" data-design-text-token="title-lg">AI Development</h3>
-                                            <p className="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Applied ML &amp; LLM Automation</p>
-                                        </div>
-                                        <span className="inline-flex items-center justify-center w-11 h-11 rounded-md bg-light-primary-container text-light-primary shrink-0">
-                                            <span className="material-symbols-outlined text-headline-sm md:text-headline-md" aria-hidden="true">psychology</span>
-                                        </span>
-                                    </header>
-                                    <p className="font-body text-body-sm md:text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
-                                        Custom machine learning models, intelligent document workflows, and retrieval-augmented enterprise assistants.
-                                    </p>
-                                </div>
-                                <a href="#services-ai" className="inline-flex items-center gap-gutter-xs font-body text-label-md text-light-primary hover:text-primary-10 pt-2">
-                                    <span 
-                                    className='font-label md:text-label-lg text-mono-sm'
-                                    data-design-text-token="label-md">Explore AI Solutions</span>
-                                    <span className="material-symbols-outlined text-title-sm" aria-hidden="true">chevron_right</span>
-                                </a>
-                            </article>
+                            {serviceCards.map((service) => (
+                                <article
+                                    key={service.id}
+                                    data-component-id="card-elevated"
+                                    data-component-type="card"
+                                    data-component-variant="elevated"
+                                    className="h-full bg-light-surface border border-light-outline rounded-lg p-6 shadow-sm hover:border-brand-blue transition-colors duration-state-change flex flex-col justify-between gap-gutter-md"
+                                >
+                                    <div className="flex flex-col gap-gutter-md">
+                                        <header className="flex items-start justify-between gap-gutter-md">
+                                            <div className="flex flex-col gap-gutter-xs">
+                                                <h3 className="font-headline text-title-md md:text-title-lg text-light-on-surface">
+                                                    {service.title}
+                                                </h3>
 
-                            {/* <!-- 2. Software Development --> */}
-                            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" className="h-full bg-light-surface border border-light-outline rounded-lg p-6 shadow-sm hover:border-brand-blue transition-colors duration-state-change flex flex-col justify-between gap-gutter-md">
-                                <div className="flex flex-col gap-gutter-md">
-                                    <header className="flex items-start justify-between gap-gutter-md">
-                                        <div className="flex flex-col gap-gutter-xs">
-                                            <h3 className="font-headline text-title-md md:text-title-lg text-light-on-surface" data-design-text-token="title-lg">Software Development</h3>
-                                            <p className="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Custom Enterprise Systems</p>
-                                        </div>
-                                        <span className="inline-flex items-center justify-center w-11 h-11 rounded-md bg-light-primary-container text-light-primary shrink-0">
-                                            <span className="material-symbols-outlined text-headline-md" aria-hidden="true">terminal</span>
-                                        </span>
-                                    </header>
-                                    <p className="font-body text-body-sm md:text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
-                                        High-throughput backend platforms, ERP integrations, and mission-critical software tailored to your operations.
-                                    </p>
-                                </div>
-                                <a href="#services-software" className="inline-flex items-center gap-gutter-xs font-body text-label-md text-light-primary hover:text-primary-10 pt-2">
-                                    <span
-                                    className='md:text-label-lg text-mono-sm'
-                                     data-design-text-token="label-md">Explore Custom Software</span>
-                                    <span className="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>
-                                </a>
-                            </article>
+                                                <p className="font-body text-body-sm text-light-on-surface-variant">
+                                                    {service.subtitle}
+                                                </p>
+                                            </div>
 
-                            {/* <!-- 3. Web Development --> */}
-                            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" className="h-full bg-light-surface border border-light-outline rounded-lg p-6 shadow-sm hover:border-brand-blue transition-colors duration-state-change flex flex-col justify-between gap-gutter-md">
-                                <div className="flex flex-col gap-gutter-md">
-                                    <header className="flex items-start justify-between gap-gutter-md">
-                                        <div className="flex flex-col gap-gutter-xs">
-                                            <h3 className="font-headline text-title-md md:text-title-lg text-light-on-surface" data-design-text-token="title-lg">Web Development</h3>
-                                            <p className="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Modern Web Applications</p>
-                                        </div>
-                                        <span className="inline-flex items-center justify-center w-11 h-11 rounded-md bg-light-primary-container text-light-primary shrink-0">
-                                            <span className="material-symbols-outlined text-headline-md" aria-hidden="true">language</span>
-                                        </span>
-                                    </header>
-                                    <p className="font-body text-body-sm md:text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
-                                        Fast, accessible React web applications, customer portals, and SaaS dashboards built with clean API architecture.
-                                    </p>
-                                </div>
-                                <a href="#services-web" className="inline-flex items-center gap-gutter-xs font-body text-label-md text-light-primary hover:text-primary-10 pt-2">
-                                    <span
-                                    className='md:text-label-lg text-mono-sm'
-                                     data-design-text-token="label-md">Explore Web Platforms</span>
-                                    <span className="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>
-                                </a>
-                            </article>
+                                            <span className="inline-flex items-center justify-center w-11 h-11 rounded-md bg-light-primary-container text-light-primary shrink-0">
+                                                <span
+                                                    className="material-symbols-outlined text-headline-sm md:text-headline-md"
+                                                    aria-hidden="true"
+                                                >
+                                                    {service.icon}
+                                                </span>
+                                            </span>
+                                        </header>
 
-                            {/* <!-- 4. Mobile App Development --> */}
-                            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" className="h-full bg-light-surface border border-light-outline rounded-lg p-6 shadow-sm hover:border-brand-blue transition-colors duration-state-change flex flex-col justify-between gap-gutter-md">
-                                <div className="flex flex-col gap-gutter-md">
-                                    <header className="flex items-start justify-between gap-gutter-md">
-                                        <div className="flex flex-col gap-gutter-xs">
-                                            <h3 className="font-headline text-title-md md:text-title-lg text-light-on-surface" data-design-text-token="title-lg">Mobile App Development</h3>
-                                            <p className="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">iOS, Android &amp; Cross-Platform</p>
-                                        </div>
-                                        <span className="inline-flex items-center justify-center w-11 h-11 rounded-md bg-light-primary-container text-light-primary shrink-0">
-                                            <span className="material-symbols-outlined text-headline-md" aria-hidden="true">smartphone</span>
-                                        </span>
-                                    </header>
-                                    <p className="font-body text-body-sm md:text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
-                                        Responsive native and cross-platform mobile apps engineered for smooth performance, offline sync, and security.
-                                    </p>
-                                </div>
-                                <a href="#services-mobile" className="inline-flex items-center gap-gutter-xs font-body text-label-md text-light-primary hover:text-primary-10 pt-2">
-                                    <span
-                                    className='md:text-label-lg text-mono-sm' 
-                                    data-design-text-token="label-md">Explore Mobile Apps</span>
-                                    <span className="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>
-                                </a>
-                            </article>
+                                        <p className="font-body text-body-sm md:text-body-md text-light-on-surface-variant text-pretty">
+                                            {service.description}
+                                        </p>
+                                    </div>
 
-                            {/* <!-- 5. IT Consulting --> */}
-                            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" className="h-full bg-light-surface border border-light-outline rounded-lg p-6 shadow-sm hover:border-brand-blue transition-colors duration-state-change flex flex-col justify-between gap-gutter-md">
-                                <div className="flex flex-col gap-gutter-md">
-                                    <header className="flex items-start justify-between gap-gutter-md">
-                                        <div className="flex flex-col gap-gutter-xs">
-                                            <h3 className="font-headline text-title-md md:text-title-lg text-light-on-surface" data-design-text-token="title-lg">IT Consulting</h3>
-                                            <p className="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Architecture &amp; Advisory</p>
-                                        </div>
-                                        <span className="inline-flex items-center justify-center w-11 h-11 rounded-md bg-light-primary-container text-light-primary shrink-0">
-                                            <span className="material-symbols-outlined text-headline-md" aria-hidden="true">architecture</span>
+                                    <a
+                                        href={service.link}
+                                        className="inline-flex items-center gap-gutter-xs font-body text-label-md text-light-primary hover:text-primary-10 pt-2"
+                                    >
+                                        <span className="md:text-label-lg text-mono-sm">
+                                            {service.linkText}
                                         </span>
-                                    </header>
-                                    <p className="font-body text-body-sm md:text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
-                                        Technical audits, cloud cost optimization, security roadmaps, and pragmatic technology selection for leadership teams.
-                                    </p>
-                                </div>
-                                <a href="#services-consulting" className="inline-flex items-center gap-gutter-xs font-body text-label-md text-light-primary hover:text-primary-10 pt-2">
-                                    <span 
-                                    className='md:text-label-lg text-mono-sm' 
-                                    data-design-text-token="label-md">Explore Advisory</span>
-                                    <span className="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>
-                                </a>
-                            </article>
 
-                            {/* <!-- 6. Digital Transformation --> */}
-                            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" className="h-full bg-light-surface border border-light-outline rounded-lg p-6 shadow-sm hover:border-brand-blue transition-colors duration-state-change flex flex-col justify-between gap-gutter-md">
-                                <div className="flex flex-col gap-gutter-md">
-                                    <header className="flex items-start justify-between gap-gutter-md">
-                                        <div className="flex flex-col gap-gutter-xs">
-                                            <h3 className="font-headline text-title-md md:text-title-lg text-light-on-surface" data-design-text-token="title-lg">Digital Transformation</h3>
-                                            <p className="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Cloud &amp; Legacy Modernization</p>
-                                        </div>
-                                        <span className="inline-flex items-center justify-center w-11 h-11 rounded-md bg-light-primary-container text-light-primary shrink-0">
-                                            <span className="material-symbols-outlined text-headline-md" aria-hidden="true">cloud_done</span>
+                                        <span
+                                            className="material-symbols-outlined text-title-md"
+                                            aria-hidden="true"
+                                        >
+                                            chevron_right
                                         </span>
-                                    </header>
-                                    <p className="font-body text-body-sm md:text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
-                                        Structured migration of legacy systems to cloud-native microservices, automated CI/CD, and unified data pipelines.
-                                    </p>
-                                </div>
-                                <a href="#services-transformation" className="inline-flex items-center gap-gutter-xs font-body text-label-md text-light-primary hover:text-primary-10 pt-2">
-                                    <span 
-                                    className='md:text-label-lg text-mono-sm' 
-                                    data-design-text-token="label-md">Explore Modernization</span>
-                                    <span className="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>
-                                </a>
-                            </article>
+                                    </a>
+                                </article>
+                            ))}
                         </div>
+
                     </div>
                 </section>
 
@@ -244,33 +406,35 @@ const Hero = () => {
                         {/* <!-- Why Choose Us --> */}
                         <div className="lg:col-span-6 flex flex-col gap-gutter-lg">
                             <div className="flex flex-col gap-gutter-sm">
-                                <span className="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">WHY LALA INFOTECH</span>
+                                <span className="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">WHY ZENGS SOFTWARE SOLUTON</span>
                                 <h2 className="font-headline text-headline-lg text-light-secondary text-balance" data-design-text-token="headline-lg">
                                     Engineering Discipline You Can Measure
                                 </h2>
                             </div>
                             <div className="grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
-                                <div className="flex flex-col gap-gutter-xs p-5 rounded-lg bg-light-surface-subtle border border-light-outline">
-                                    <span className="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">verified_user</span>
-                                    <h3 className="font-headline text-title-md text-light-on-surface mt-1" data-design-text-token="title-md">Security-First Design</h3>
-                                    <p className="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Role-based access, encrypted pipelines, and OWASP-aligned code reviews from day one.</p>
-                                </div>
-                                <div className="flex flex-col gap-gutter-xs p-5 rounded-lg bg-light-surface-subtle border border-light-outline">
-                                    <span className="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">groups</span>
-                                    <h3 className="font-headline text-title-md text-light-on-surface mt-1" data-design-text-token="title-md">Senior Delivery Pods</h3>
-                                    <p className="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Cross-functional engineers, architects, and QA specialists aligned to your roadmap.</p>
-                                </div>
-                                <div className="flex flex-col gap-gutter-xs p-5 rounded-lg bg-light-surface-subtle border border-light-outline">
-                                    <span className="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">speed</span>
-                                    <h3 className="font-headline text-title-md text-light-on-surface mt-1" data-design-text-token="title-md">Predictable Sprints</h3>
-                                    <p className="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Transparent weekly demos, clear milestone tracking, and zero surprise handoffs.</p>
-                                </div>
-                                <div className="flex flex-col gap-gutter-xs p-5 rounded-lg bg-light-surface-subtle border border-light-outline">
-                                    <span className="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">hub</span>
-                                    <h3 className="font-headline text-title-md text-light-on-surface mt-1" data-design-text-token="title-md">Maintainable Codebases</h3>
-                                    <p className="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Modular React and Django architectures documented for smooth internal team ownership.</p>
-                                </div>
+                                {whyChooseUs.map((item) => (
+                                    <div
+                                        key={item.id}
+                                        className="flex flex-col gap-gutter-xs p-5 rounded-lg bg-light-surface-subtle border border-light-outline"
+                                    >
+                                        <span
+                                            className="material-symbols-outlined text-headline-md text-light-primary"
+                                            aria-hidden="true"
+                                        >
+                                            {item.icon}
+                                        </span>
+
+                                        <h3 className="font-headline text-title-md text-light-on-surface mt-1">
+                                            {item.title}
+                                        </h3>
+
+                                        <p className="font-body text-body-sm text-light-on-surface-variant">
+                                            {item.description}
+                                        </p>
+                                    </div>
+                                ))}
                             </div>
+
                         </div>
 
                         {/* <!-- Technology Expertise --> */}
@@ -282,37 +446,29 @@ const Hero = () => {
                                 </h2>
                             </div>
                             <div className="bg-light-surface-subtle border border-light-outline rounded-lg p-6 flex flex-col gap-gutter-lg">
-                                <div className="flex flex-col gap-gutter-sm">
-                                    <span className="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">FRONTEND &amp; MOBILE</span>
-                                    <div className="flex flex-wrap gap-gutter-sm">
-                                        <span className="px-3.5 py-1.5 rounded bg-light-surface border border-light-outline font-body text-label-md text-light-on-surface" data-design-text-token="label-md">React.js</span>
-                                        <span className="px-3.5 py-1.5 rounded bg-light-surface border border-light-outline font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Next.js</span>
-                                        <span className="px-3.5 py-1.5 rounded bg-light-surface border border-light-outline font-body text-label-md text-light-on-surface" data-design-text-token="label-md">TypeScript</span>
-                                        <span className="px-3.5 py-1.5 rounded bg-light-surface border border-light-outline font-body text-label-md text-light-on-surface" data-design-text-token="label-md">React Native</span>
-                                        <span className="px-3.5 py-1.5 rounded bg-light-surface border border-light-outline font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Flutter</span>
+                                {technologyStack.map((stack) => (
+                                    <div
+                                        key={stack.id}
+                                        className="flex flex-col gap-gutter-sm"
+                                    >
+                                        <span className="font-mono text-mono-sm text-light-on-surface-variant">
+                                            {stack.category}
+                                        </span>
+
+                                        <div className="flex flex-wrap gap-gutter-sm">
+                                            {stack.technologies.map((technology, index) => (
+                                                <span
+                                                    key={index}
+                                                    className="px-3.5 py-1.5 rounded bg-light-surface border border-light-outline font-body text-label-md text-light-on-surface"
+                                                >
+                                                    {technology}
+                                                </span>
+                                            ))}
+                                        </div>
                                     </div>
-                                </div>
-                                <div className="flex flex-col gap-gutter-sm">
-                                    <span className="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">BACKEND &amp; DATABASES</span>
-                                    <div className="flex flex-wrap gap-gutter-sm">
-                                        <span className="px-3.5 py-1.5 rounded bg-light-surface border border-light-outline font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Python</span>
-                                        <span className="px-3.5 py-1.5 rounded bg-light-surface border border-light-outline font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Django REST Framework</span>
-                                        <span className="px-3.5 py-1.5 rounded bg-light-surface border border-light-outline font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Node.js</span>
-                                        <span className="px-3.5 py-1.5 rounded bg-light-surface border border-light-outline font-body text-label-md text-light-on-surface" data-design-text-token="label-md">MySQL</span>
-                                        <span className="px-3.5 py-1.5 rounded bg-light-surface border border-light-outline font-body text-label-md text-light-on-surface" data-design-text-token="label-md">PostgreSQL</span>
-                                    </div>
-                                </div>
-                                <div className="flex flex-col gap-gutter-sm">
-                                    <span className="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">AI, CLOUD &amp; DEVOPS</span>
-                                    <div className="flex flex-wrap gap-gutter-sm">
-                                        <span className="px-3.5 py-1.5 rounded bg-light-surface border border-light-outline font-body text-label-md text-light-on-surface" data-design-text-token="label-md">PyTorch</span>
-                                        <span className="px-3.5 py-1.5 rounded bg-light-surface border border-light-outline font-body text-label-md text-light-on-surface" data-design-text-token="label-md">LLM Pipelines</span>
-                                        <span className="px-3.5 py-1.5 rounded bg-light-surface border border-light-outline font-body text-label-md text-light-on-surface" data-design-text-token="label-md">AWS</span>
-                                        <span className="px-3.5 py-1.5 rounded bg-light-surface border border-light-outline font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Docker</span>
-                                        <span className="px-3.5 py-1.5 rounded bg-light-surface border border-light-outline font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Kubernetes</span>
-                                    </div>
-                                </div>
+                                ))}
                             </div>
+
                         </div>
                     </div>
                 </section>
@@ -324,22 +480,22 @@ const Hero = () => {
                             <span className="font-mono text-mono-sm text-brand-orange" data-design-text-token="mono-sm"> METRICS • PLACEHOLDER VALUES</span>
                         </div>
                         <div className="grid grid-cols-2 md:grid-cols-4 gap-gutter-lg">
-                            <div className="bg-dark-surface-container border border-dark-outline rounded-lg p-4 md:p-6 flex flex-col gap-gutter-xs">
-                                <span className="font-headline  text-2xl md:text-display-md text-dark-on-surface tabular-nums" data-design-text-token="display-md">120+</span>
-                                <span className="font-body  text-mono-sm md:text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm"> Projects Delivered </span>
-                            </div>
-                            <div className="bg-dark-surface-container border border-dark-outline rounded-lg p-4 md:p-6 flex flex-col gap-gutter-xs">
-                                <span className="font-headline text-2xl md:text-display-md text-brand-orange tabular-nums" data-design-text-token="display-md">98%</span>
-                                <span className="font-body text-mono-sm md:text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Client Retention Rate</span>
-                            </div>
-                            <div className="bg-dark-surface-container border border-dark-outline rounded-lg p-4 md:p-6 flex flex-col gap-gutter-xs">
-                                <span className="font-headline text-2xl md:text-display-md text-dark-on-surface tabular-nums" data-design-text-token="display-md">50+</span>
-                                <span className="font-body text-mono-sm md:text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Engineers &amp; Architects</span>
-                            </div>
-                            <div className="bg-dark-surface-container border border-dark-outline rounded-lg p-4 md:p-6 flex flex-col gap-gutter-xs">
-                                <span className="font-headline text-2xl md:text-display-md text-dark-on-surface tabular-nums" data-design-text-token="display-md">8+</span>
-                                <span className="font-body text-mono-sm md:text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Core Industry Verticals</span>
-                            </div>
+                            {companyStats.map((stat) => (
+                                <div
+                                    key={stat.id}
+                                    className="bg-dark-surface-container border border-dark-outline rounded-lg p-4 md:p-6 flex flex-col gap-gutter-xs"
+                                >
+                                    <span
+                                        className={`font-headline text-2xl md:text-display-md ${stat.color} tabular-nums`}
+                                    >
+                                        {stat.value}
+                                    </span>
+
+                                    <span className="font-body text-mono-sm md:text-body-sm text-dark-on-surface-variant">
+                                        {stat.label}
+                                    </span>
+                                </div>
+                            ))}
                         </div>
                     </div>
                 </section>
@@ -357,75 +513,64 @@ const Hero = () => {
                             </div>
                             <a href="#portfolio-page" className="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:text-primary-10 shrink-0">
                                 <span
-                                className='md:text-label-lg text-mono-sm'  
-                                data-design-text-token="label-lg">Explore Full Portfolio</span>
+                                    className='md:text-label-lg text-mono-sm'
+                                    data-design-text-token="label-lg">Explore Full Portfolio</span>
                                 <span className="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
                             </a>
                         </div>
 
                         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
-                            {/* <!-- Project 1 --> */}
-                            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" className="h-full bg-light-surface border border-light-outline rounded-lg overflow-hidden shadow-sm flex flex-col justify-between">
-                                <div className="flex flex-col">
-                                    <img src="images/image_2.png" alt="FinCore Ledger Platform interface" className="w-full h-52 object-cover border-b border-light-outline" />
-                                    <div className="p-6 flex flex-col gap-gutter-sm">
-                                        <span className="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">FINANCE • SAMPLE CASE STUDY</span>
-                                        <h3 className="font-headline text-title-md md:text-title-lg text-light-on-surface" data-design-text-token="title-lg">FinCore Ledger Platform</h3>
-                                        <p className="font-body text-body-sm md:text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
-                                            Multi-currency settlement and automated reconciliation platform built with Django REST Framework, React, and MySQL.
-                                        </p>
-                                    </div>
-                                </div>
-                                <footer className="px-6 py-4 border-t border-light-outline flex items-center justify-between">
-                                    <a href="#project-fincore" className="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:text-primary-10">
-                                        <span 
-                                        className='md:text-label-lg text-mono-sm' 
-                                        data-design-text-token="label-lg">View Project</span>
-                                        <span className="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
-                                    </a>
-                                </footer>
-                            </article>
+                            {projects.map((project) => (
+                                <article
+                                    key={project.id}
+                                    data-component-id="card-action"
+                                    data-component-type="card"
+                                    data-component-variant="action"
+                                    className="h-full bg-light-surface border border-light-outline rounded-lg overflow-hidden shadow-sm flex flex-col justify-between"
+                                >
+                                    <div className="flex flex-col">
+                                        <img
+                                            src={project.image}
+                                            alt={project.imageAlt}
+                                            className="w-full h-52 object-cover border-b border-light-outline"
+                                        />
 
-                            {/* <!-- Project 2 --> */}
-                            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" className="h-full bg-light-surface border border-light-outline rounded-lg overflow-hidden shadow-sm flex flex-col justify-between">
-                                <div className="flex flex-col">
-                                    <img src="images/image_3.png" alt="MedFlow Clinical Operations interface" className="w-full h-52 object-cover border-b border-light-outline" />
-                                    <div className="p-6 flex flex-col gap-gutter-sm">
-                                        <span className="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">HEALTHCARE • SAMPLE CASE STUDY</span>
-                                        <h3 className="font-headline text-title-md md:text-title-lg text-light-on-surface" data-design-text-token="title-lg">MedFlow Clinical Suite</h3>
-                                        <p className="font-body text-body-sm md:text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
-                                            Patient intake automation, diagnostic scheduling, and AI-assisted triage workflows for multi-clinic networks.
-                                        </p>
-                                    </div>
-                                </div>
-                                <footer className="px-6 py-4 border-t border-light-outline flex items-center justify-between">
-                                    <a href="#project-medflow" className="inline-flex items-center gap-gutter-xs font-body md:text-label-lg text-mono-sm text-light-primary hover:text-primary-10">
-                                        <span data-design-text-token="label-lg">View Project</span>
-                                        <span className="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
-                                    </a>
-                                </footer>
-                            </article>
+                                        <div className="p-6 flex flex-col gap-gutter-sm">
+                                            <span className="font-mono text-mono-sm text-light-primary">
+                                                {project.category} • {project.type}
+                                            </span>
 
-                            {/* <!-- Project 3 --> */}
-                            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" className="h-full bg-light-surface border border-light-outline rounded-lg overflow-hidden shadow-sm flex flex-col justify-between">
-                                <div className="flex flex-col">
-                                    <img src="images/image_4.png" alt="RetailPulse Omnichannel Commerce interface" className="w-full h-52 object-cover border-b border-light-outline" />
-                                    <div className="p-6 flex flex-col gap-gutter-sm">
-                                        <span className="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">E-COMMERCE • SAMPLE CASE STUDY</span>
-                                        <h3 className="font-headline text-title-md md:text-title-lg text-light-on-surface" data-design-text-token="title-lg">RetailPulse Commerce Cloud</h3>
-                                        <p className="font-body text-body-sm md:text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
-                                            Unified inventory synchronization, B2B checkout, and real-time order telemetry across regional warehouses.
-                                        </p>
+                                            <h3 className="font-headline text-title-md md:text-title-lg text-light-on-surface">
+                                                {project.title}
+                                            </h3>
+
+                                            <p className="font-body text-body-sm md:text-body-md text-light-on-surface-variant text-pretty">
+                                                {project.description}
+                                            </p>
+                                        </div>
                                     </div>
-                                </div>
-                                <footer className="px-6 py-4 border-t border-light-outline flex items-center justify-between">
-                                    <a href="#project-retailpulse" className="inline-flex items-center gap-gutter-xs font-body md:text-label-lg text-mono-sm text-light-primary hover:text-primary-10">
-                                        <span data-design-text-token="label-lg">View Project</span>
-                                        <span className="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
-                                    </a>
-                                </footer>
-                            </article>
+
+                                    <footer className="px-6 py-4 border-t border-light-outline flex items-center justify-between">
+                                        <a
+                                            href={project.link}
+                                            className="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:text-primary-10"
+                                        >
+                                            <span className="md:text-label-lg text-mono-sm">
+                                                {project.linkText}
+                                            </span>
+
+                                            <span
+                                                className="material-symbols-outlined text-title-md"
+                                                aria-hidden="true"
+                                            >
+                                                arrow_forward
+                                            </span>
+                                        </a>
+                                    </footer>
+                                </article>
+                            ))}
                         </div>
+
                     </div>
                 </section>
 
@@ -440,39 +585,25 @@ const Hero = () => {
                         </div>
 
                         <div className="grid grid-cols-2 md:grid-cols-4 gap-gutter-md">
-                            <div className="p-3 md:p-5 rounded-lg bg-light-surface-subtle border border-light-outline flex items-center gap-gutter-md">
-                                <span className="material-symbols-outlined text-headline-sm md:text-headline-md text-light-primary " aria-hidden="true">local_hospital</span>
-                                <span className="font-headline text-title-sm md:text-title-md text-light-on-surface" data-design-text-token="title-md">Healthcare</span>
-                            </div>
-                            <div className="p-3 md:p-5 rounded-lg bg-light-surface-subtle border border-light-outline flex items-center gap-gutter-md">
-                                <span className="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">school</span>
-                                <span className="font-headline text-title-sm md:text-title-md  text-light-on-surface" data-design-text-token="title-md">Education</span>
-                            </div>
-                            <div className="p-3 md:p-5  rounded-lg bg-light-surface-subtle border border-light-outline flex items-center gap-gutter-md">
-                                <span className="material-symbols-outlined text-headline-md text-light-primary shrink-0" aria-hidden="true">account_balance</span>
-                                <span className="font-headline text-title-sm md:text-title-md  text-light-on-surface" data-design-text-token="title-md">Finance</span>
-                            </div>
-                            <div className="p-3 md:p-5 rounded-lg bg-light-surface-subtle border border-light-outline flex items-center gap-gutter-md">
-                                <span className="material-symbols-outlined text-headline-md text-light-primary shrink-0" aria-hidden="true">shopping_bag</span>
-                                <span className="font-headline text-title-sm md:text-title-md text-light-on-surface" data-design-text-token="title-md">E-Commerce</span>
-                            </div>
-                            <div className="p-3 md:p-5 rounded-lg bg-light-surface-subtle border border-light-outline flex items-center gap-gutter-md">
-                                <span className="material-symbols-outlined text-headline-md text-light-primary shrink-0" aria-hidden="true">apartment</span>
-                                <span className="font-headline text-title-sm md:text-title-md  text-light-on-surface" data-design-text-token="title-md">Real Estate</span>
-                            </div>
-                            <div className="p-3 md:p-5 rounded-lg bg-light-surface-subtle border border-light-outline flex items-center gap-gutter-md">
-                                <span className="material-symbols-outlined text-headline-md text-light-primary shrink-0" aria-hidden="true">precision_manufacturing</span>
-                                <span className="font-headline text-title-sm md:text-title-md  text-light-on-surface" data-design-text-token="title-md">Manufacturing</span>
-                            </div>
-                            <div className="p-3 md:p-5 rounded-lg bg-light-surface-subtle border border-light-outline flex items-center gap-gutter-md">
-                                <span className="material-symbols-outlined text-headline-md text-light-primary shrink-0" aria-hidden="true">rocket_launch</span>
-                                <span className="font-headline text-title-sm md:text-title-md  text-light-on-surface" data-design-text-token="title-md">Startups</span>
-                            </div>
-                            <div className="p-3 md:p-5 rounded-lg bg-light-surface-subtle border border-light-outline flex items-center gap-gutter-md">
-                                <span className="material-symbols-outlined text-headline-md text-light-primary shrink-0" aria-hidden="true">business_center</span>
-                                <span className="font-headline text-title-sm md:text-title-md  text-light-on-surface" data-design-text-token="title-md">Professional Services</span>
-                            </div>
+                            {industries.map((industry) => (
+                                <div
+                                    key={industry.id}
+                                    className="p-3 md:p-5 rounded-lg bg-light-surface-subtle border border-light-outline flex items-center gap-gutter-md flex-auto"
+                                >
+                                    <span
+                                        className="material-symbols-outlined text-headline-sm md:text-headline-md text-light-primary shrink-0"
+                                        aria-hidden="true"
+                                    >
+                                        {industry.icon}
+                                    </span>
+
+                                    <span className="font-headline text-title-sm md:text-title-md text-light-on-surface">
+                                        {industry.title}
+                                    </span>
+                                </div>
+                            ))}
                         </div>
+
                     </div>
                 </section>
 

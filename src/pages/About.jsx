@@ -4,14 +4,111 @@ import Footer from '../components/Footer';
 import { Link } from 'react-router';
 
 function About() {
+
+
+  const companyValues = [
+    {
+      id: 1,
+      icon: "precision_manufacturing",
+      title: "Engineering Rigor",
+      description:
+        "Clean codebases, automated testing, and peer-reviewed architecture built to last.",
+    },
+    {
+      id: 2,
+      icon: "handshake",
+      title: "Radical Clarity",
+      description:
+        "Honest timelines, proactive risk communication, and full visibility into delivery.",
+    },
+    {
+      id: 3,
+      icon: "lightbulb",
+      title: "Pragmatic Innovation",
+      description:
+        "Adopting AI and cloud capabilities where they create real, measurable user value.",
+    },
+    {
+      id: 4,
+      icon: "shield_lock",
+      title: "Security Ownership",
+      description:
+        "Data protection, role-based governance, and compliance embedded from day one.",
+    },
+  ];
+
+
+  const developmentProcess = [
+    {
+      id: 1,
+      icon: "explore",
+      title: "Discovery & Architecture",
+      description:
+        "Requirements mapping, system blueprints, and milestone scoping before a single line of code is written.",
+    },
+    {
+      id: 2,
+      icon: "sync_alt",
+      title: "Agile Sprint Execution",
+      description:
+        "Two-week engineering iterations with live staging previews and continuous stakeholder feedback.",
+    },
+    {
+      id: 3,
+      icon: "fact_check",
+      title: "Quality & Security QA",
+      description:
+        "Automated integration suites, performance benchmarking, and security audits prior to release.",
+    },
+    {
+      id: 4,
+      icon: "trending_up",
+      title: "Launch & Optimization",
+      description:
+        "Zero-downtime deployment, observability dashboards, and ongoing SLA-backed evolution.",
+    },
+  ];
+
+
+
+  const leadershipTeam = [
+    {
+      id: 1,
+      name: "Ashutosh Pal",
+      designation: "CTO",
+      role: "CHIEF TECHNOLOGY OFFICER",
+      image: "images/image_2.png",
+      imageAlt: "Sample Chief Technology Officer portrait",
+      description:
+        "Leads enterprise system architecture, cloud governance, and technical strategy across global client engagements.",
+    },
+    {
+      id: 2,
+      name: "Sandesh Yadav",
+      designation: "Head of AI",
+      role: "AI & DATA ENGINEERING LEAD",
+      image: "images/image_3.png",
+      imageAlt: "Sample Head of AI Engineering portrait",
+      description:
+        "Oversees applied machine learning, enterprise LLM automation, and data pipeline reliability.",
+    },
+    {
+      id: 3,
+      name: "Pavan Pal",
+      designation: "VP Delivery",
+      role: "VP OF ENGINEERING DELIVERY",
+      image: "images/image_4.png",
+      imageAlt: "Sample VP of Delivery portrait",
+      description:
+        "Directs cross-functional agile pods, QA standards, and on-time production releases.",
+    },
+  ];
+
+
   return (
     <>
       <Header />
-      {/* <PageBanner
-        subtitle="ABOUT ZENGS SOFTWARE SOLUTION"
-        title="We Build Technology for a Better Tomorrow."
-        description="We combine innovation, creativity and engineering to develop meaningful digital solutions."
-      /> */}
+
 
       {/* main section */}
 
@@ -135,30 +232,29 @@ function About() {
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
-              <article className="h-full bg-light-surface-subtle border border-light-outline rounded-lg p-6 flex flex-col gap-gutter-sm">
-                <span className="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">precision_manufacturing</span>
-                <h3 className="font-headline text-title-md md:text-title-lg  text-light-on-surface mt-1" data-design-text-token="title-lg">Engineering Rigor</h3>
-                <p className="font-body text-mono-sm md:text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Clean codebases, automated testing, and peer-reviewed architecture built to last.</p>
-              </article>
+              {companyValues.map((item) => (
+                <article
+                  key={item.id}
+                  className="h-full bg-light-surface-subtle border border-light-outline rounded-lg p-6 flex flex-col gap-gutter-sm"
+                >
+                  <span
+                    className="material-symbols-outlined text-headline-md text-light-primary"
+                    aria-hidden="true"
+                  >
+                    {item.icon}
+                  </span>
 
-              <article className="h-full bg-light-surface-subtle border border-light-outline rounded-lg p-6 flex flex-col gap-gutter-sm">
-                <span className="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">handshake</span>
-                <h3 className="font-headline text-title-md md:text-title-lgg text-light-on-surface mt-1" data-design-text-token="title-lg">Radical Clarity</h3>
-                <p className="font-body text-mono-sm md:text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Honest timelines, proactive risk communication, and full visibility into delivery.</p>
-              </article>
+                  <h3 className="font-headline text-title-md md:text-title-lg text-light-on-surface mt-1">
+                    {item.title}
+                  </h3>
 
-              <article className="h-full bg-light-surface-subtle border border-light-outline rounded-lg p-6 flex flex-col gap-gutter-sm">
-                <span className="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">lightbulb</span>
-                <h3 className="font-headline text-title-md md:text-title-lg text-light-on-surface mt-1" data-design-text-token="title-lg">Pragmatic Innovation</h3>
-                <p className="font-body text-mono-sm md:text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Adopting AI and cloud capabilities where they create real, measurable user value.</p>
-              </article>
-
-              <article className="h-full bg-light-surface-subtle border border-light-outline rounded-lg p-6 flex flex-col gap-gutter-sm">
-                <span className="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">shield_lock</span>
-                <h3 className="font-headline text-title-md md:text-title-lg text-light-on-surface mt-1" data-design-text-token="title-lg">Security Ownership</h3>
-                <p className="font-body text-mono-sm md:text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Data protection, role-based governance, and compliance embedded from day one.</p>
-              </article>
+                  <p className="font-body text-mono-sm md:text-body-sm text-light-on-surface-variant text-pretty">
+                    {item.description}
+                  </p>
+                </article>
+              ))}
             </div>
+
           </div>
         </section>
 
@@ -175,27 +271,29 @@ function About() {
               </div>
 
               <div className="grid grid-cols-2 md:grid-cols-2 gap-gutter-md items-stretch">
-                <div className="bg-light-surface border border-light-outline rounded-lg p-4 md:p-5 flex flex-col gap-gutter-xs">
-                  <span className="material-symbols-outlined text-headline-sm text-light-primary" aria-hidden="true">explore</span>
-                  <h3 className="font-headline text-title-sm md:text-title-md text-light-on-surface mt-1" data-design-text-token="title-md">Discovery &amp; Architecture</h3>
-                  <p className="font-body text-mono-sm md:text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Requirements mapping, system blueprints, and milestone scoping before a single line of code is written.</p>
-                </div>
-                <div className="bg-light-surface border border-light-outline rounded-lg p-4 md:p-5 flex flex-col gap-gutter-xs">
-                  <span className="material-symbols-outlined text-headline-sm text-light-primary" aria-hidden="true">sync_alt</span>
-                  <h3 className="font-headline text-title-sm md:text-title-md text-light-on-surface mt-1" data-design-text-token="title-md">Agile Sprint Execution</h3>
-                  <p className="font-body text-mono-sm md:text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Two-week engineering iterations with live staging previews and continuous stakeholder feedback.</p>
-                </div>
-                <div className="bg-light-surface border border-light-outline rounded-lg p-4 md:p-5 flex flex-col gap-gutter-xs">
-                  <span className="material-symbols-outlined text-headline-sm text-light-primary" aria-hidden="true">fact_check</span>
-                  <h3 className="font-headline text-title-sm md:text-title-md text-light-on-surface mt-1" data-design-text-token="title-md">Quality &amp; Security QA</h3>
-                  <p className="font-body text-mono-sm md:text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Automated integration suites, performance benchmarking, and security audits prior to release.</p>
-                </div>
-                <div className="bg-light-surface border border-light-outline rounded-lg p-4 md:p-5 flex flex-col gap-gutter-xs">
-                  <span className="material-symbols-outlined text-headline-sm text-light-primary" aria-hidden="true">trending_up</span>
-                  <h3 className="font-headline text-title-sm md:text-title-md text-light-on-surface mt-1" data-design-text-token="title-md">Launch &amp; Optimization</h3>
-                  <p className="font-body text-mono-sm md:text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Zero-downtime deployment, observability dashboards, and ongoing SLA-backed evolution.</p>
-                </div>
+                {developmentProcess.map((item) => (
+                  <div
+                    key={item.id}
+                    className="bg-light-surface border border-light-outline rounded-lg p-4 md:p-5 flex flex-col gap-gutter-xs"
+                  >
+                    <span
+                      className="material-symbols-outlined text-headline-sm text-light-primary"
+                      aria-hidden="true"
+                    >
+                      {item.icon}
+                    </span>
+
+                    <h3 className="font-headline text-title-sm md:text-title-md text-light-on-surface mt-1">
+                      {item.title}
+                    </h3>
+
+                    <p className="font-body text-mono-sm md:text-body-sm text-light-on-surface-variant">
+                      {item.description}
+                    </p>
+                  </div>
+                ))}
               </div>
+
             </div>
 
             {/* Why Choose Us */}
@@ -248,39 +346,34 @@ function About() {
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
-              <article className="h-full bg-light-surface border border-light-outline rounded-lg overflow-hidden shadow-sm flex flex-col ">
-                <img src="images/image_2.png" alt="Sample Chief Technology Officer portrait" className="w-full h-72 object-cover border-b border-light-outline" />
-                <div className="p-6 flex flex-col gap-gutter-xs">
-                  <h3 className="font-headline text-title-md md:text-title-lg text-light-on-surface" data-design-text-token="title-lg">Ashutosh Pal — CTO</h3>
-                  <span className="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">CHIEF TECHNOLOGY OFFICER</span>
-                  <p className="font-body text-mono-sm md:text-body-sm text-light-on-surface-variant mt-2" data-design-text-token="body-sm">
-                    Leads enterprise system architecture, cloud governance, and technical strategy across global client engagements.
-                  </p>
-                </div>
-              </article>
+              {leadershipTeam.map((member) => (
+                <article
+                  key={member.id}
+                  className="h-full bg-light-surface border border-light-outline rounded-lg overflow-hidden shadow-sm flex flex-col"
+                >
+                  <img
+                    src={member.image}
+                    alt={member.imageAlt}
+                    className="w-full h-72 object-cover border-b border-light-outline"
+                  />
 
-              <article className="h-full bg-light-surface border border-light-outline rounded-lg overflow-hidden shadow-sm flex flex-col">
-                <img src="images/image_3.png" alt="Sample Head of AI Engineering portrait" className="w-full h-72 object-cover border-b border-light-outline" />
-                <div className="p-6 flex flex-col gap-gutter-xs">
-                  <h3 className="font-headline text-title-md md:text-title-lg text-light-on-surface" data-design-text-token="title-lg">Sandesh Yadav — Head of AI</h3>
-                  <span className="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">AI &amp; DATA ENGINEERING LEAD</span>
-                  <p className="font-body text-mono-sm md:text-body-sm text-light-on-surface-variant mt-2" data-design-text-token="body-sm">
-                    Oversees applied machine learning, enterprise LLM automation, and data pipeline reliability.
-                  </p>
-                </div>
-              </article>
+                  <div className="p-6 flex flex-col gap-gutter-xs">
+                    <h3 className="font-headline text-title-md md:text-title-lg text-light-on-surface">
+                      {member.name} — {member.designation}
+                    </h3>
 
-              <article className="h-full bg-light-surface border border-light-outline rounded-lg overflow-hidden shadow-sm flex flex-col">
-                <img src="images/image_4.png" alt="Sample VP of Delivery portrait" className="w-full h-72 object-cover border-b border-light-outline" />
-                <div className="p-6 flex flex-col gap-gutter-xs">
-                  <h3 className="font-headline text-title-md md:text-title-lg text-light-on-surface" data-design-text-token="title-lg">Pavan Pal — VP Delivery</h3>
-                  <span className="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">VP OF ENGINEERING DELIVERY</span>
-                  <p className="font-body text-mono-sm md:text-body-sm text-light-on-surface-variant mt-2" data-design-text-token="body-sm">
-                    Directs cross-functional agile pods, QA standards, and on-time production releases.
-                  </p>
-                </div>
-              </article>
+                    <span className="font-mono text-mono-sm text-light-primary">
+                      {member.role}
+                    </span>
+
+                    <p className="font-body text-mono-sm md:text-body-sm text-light-on-surface-variant mt-2">
+                      {member.description}
+                    </p>
+                  </div>
+                </article>
+              ))}
             </div>
+
           </div>
         </section>
 
