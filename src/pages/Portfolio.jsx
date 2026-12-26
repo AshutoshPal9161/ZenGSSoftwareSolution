@@ -1,4 +1,4 @@
-import React from 'react'
+import React, { useState } from 'react'
 
 
 import Header from '../components/Header';
@@ -47,7 +47,7 @@ function Portfolio() {
       id: 1,
       category: "finance",
       categoryLabel: "FINANCE",
-      image: "images/image_1.png",
+      image: "images/Softimage1.png",
       imageAlt: "FinCore Ledger Platform preview",
       title: "FinCore Ledger Platform",
       description:
@@ -60,7 +60,7 @@ function Portfolio() {
       id: 2,
       category: "healthcare",
       categoryLabel: "HEALTHCARE",
-      image: "images/image_2.png",
+      image: "images/Softimage2.png",
       imageAlt: "MedFlow Clinical Suite preview",
       title: "MedFlow Clinical Suite",
       description:
@@ -73,7 +73,7 @@ function Portfolio() {
       id: 3,
       category: "ecommerce",
       categoryLabel: "E-COMMERCE",
-      image: "images/image_3.png",
+      image: "images/Softimage3.png",
       imageAlt: "RetailPulse Commerce Cloud preview",
       title: "RetailPulse Commerce Cloud",
       description:
@@ -86,7 +86,7 @@ function Portfolio() {
       id: 4,
       category: "education",
       categoryLabel: "EDUCATION",
-      image: "images/image_4.png",
+      image: "images/aisolution.jpg",
       imageAlt: "EduFlow Campus Portal preview",
       title: "EduFlow Campus Portal",
       description:
@@ -99,7 +99,7 @@ function Portfolio() {
       id: 5,
       category: "realestate",
       categoryLabel: "REAL ESTATE",
-      image: "images/image_3.png",
+      image: "images/Product1.png",
       imageAlt: "PropGrid Asset Suite preview",
       title: "PropGrid Asset Suite",
       description:
@@ -112,7 +112,7 @@ function Portfolio() {
       id: 6,
       category: "finance",
       categoryLabel: "ENTERPRISE",
-      image: "images/image_4.png",
+      image: "images/Softimage3.png",
       imageAlt: "OpsCore Enterprise Suite preview",
       title: "OpsCore Enterprise Hub",
       description:
@@ -123,25 +123,12 @@ function Portfolio() {
     }
   ];
 
+  const [selectedDept, setselectedDept] = useState("all");
+
   return (
     <>
       <Header />
-      {/* <PageBanner
-        subtitle="OUR PORTFOLIO"
-        title="Ideas Turned Into Digital Experiences"
-        description="Discover selected software and application projects."
-      />
-
-      <section classNameName="section">
-        <div classNameName="container grid1">
-          {projects.map((project) => (
-            <ProjectCard
-              key={project[0]}
-              project={project}
-            />
-          ))}
-        </div>
-      </section> */}
+      
 
 
       {/* main section */}
@@ -176,8 +163,9 @@ function Portfolio() {
                   key={category.id}
                   type="button"
                   role="tab"
+                  onClick={() => setselectedDept(category.value)}
                   data-filter={category.value}
-                  className={`filter-btn px-4 py-2 rounded-full font-body text-label-sm md:text-label-md transition-colors ${category.value === "all"
+                  className={`filter-btn px-4 py-2 rounded-full font-body text-label-sm md:text-label-md transition-colors cursor-pointer ${selectedDept === category.value
                     ? "bg-light-primary text-light-on-primary"
                     : "bg-light-surface border border-light-outline text-light-on-surface hover:border-brand-blue"
                     }`}
@@ -190,11 +178,12 @@ function Portfolio() {
           </div>
         </section>
 
-        {/* <!-- Project Grid --> */}
+
+        {projects.filter((project) => selectedDept === "all" || project.category === selectedDept) .length > 0 ? (
         <section className="bg-light-surface py-12 md:py-section-lg border-b border-light-outline">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
 
-            {projects.map((project) => (
+            {projects.filter((project) => selectedDept === "all" || project.category === selectedDept).map((project) => (
               <article
                 key={project.id}
                 data-category={project.category}
@@ -251,6 +240,9 @@ function Portfolio() {
           </div>
         </section>
 
+          ) : (
+            <div> hell0</div>
+          )}
       </main>
 
       {/* end main */}
@@ -260,4 +252,4 @@ function Portfolio() {
   );
 }
 
-export default Portfolio
+export default Portfolio;

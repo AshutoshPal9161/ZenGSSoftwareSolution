@@ -12,7 +12,7 @@ function Products() {
             title: "Custom Web Applications",
             description:
                 "Bespoke React.js and Django web portals engineered for client onboarding, compliance workflows, and real-time operational visibility.",
-            image: "images/image_3.png",
+            image: "images/aisolution.jpg",
             imageAlt: "Custom Web Applications interface preview",
             buttonText: "Enquire About Web Apps",
             buttonLink: "/contact",
@@ -23,7 +23,7 @@ function Products() {
             title: "Software Solutions",
             description:
                 "Modular middleware, automated data connectors, and AI-enabled desktop or cloud tools built to bridge legacy and modern infrastructure.",
-            image: "images/image_4.png",
+            image: "images/Softimage3.png",
             imageAlt: "Enterprise Software Solutions interface preview",
             buttonText: "Enquire About Software",
             buttonLink: "/contact",
@@ -60,7 +60,7 @@ function Products() {
                     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
                         <div className="lg:col-span-6">
                             <div className="bg-light-surface-subtle border border-light-outline rounded-xl p-3 shadow-sm">
-                                <img src="images/image_1.png" alt="Business Management System interface preview" className="w-full h-auto rounded-lg object-cover" />
+                                <img src="images/Softimage1.png" alt="Business Management System interface preview" className="w-full h-auto rounded-lg object-cover" />
                             </div>
                         </div>
                         <div className="lg:col-span-6 flex flex-col gap-gutter-md">
@@ -90,7 +90,7 @@ function Products() {
                 {/* <!-- Product 2: E-Commerce Platform --> */}
                 <section className="bg-light-surface-subtle py-12 md:py-16 border-b border-light-outline">
                     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-                        <div className="lg:col-span-6 flex flex-col gap-gutter-md">
+                        <div className="lg:col-span-6 flex flex-col gap-gutter-md order-2 lg:order-1">
                             <span className="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">DIGITAL COMMERCE</span>
                             <h2 className="font-headline text-headline-md md:text-headline-lg text-light-secondary" data-design-text-token="headline-lg">E-Commerce Platform</h2>
                             <p className="font-body text-body-sm md:text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
@@ -111,9 +111,9 @@ function Products() {
                                 </a>
                             </div>
                         </div>
-                        <div className="lg:col-span-6">
+                        <div className="lg:col-span-6  order-1 lg:order-2">
                             <div className="bg-light-surface border border-light-outline rounded-xl p-3 shadow-sm">
-                                <img src="images/image_2.png" alt="E-Commerce Platform interface preview" className="w-full h-auto rounded-lg object-cover" />
+                                <img src="images/Softimage2.png" alt="E-Commerce Platform interface preview" className="w-full h-auto rounded-lg object-cover" />
                             </div>
                         </div>
                     </div>

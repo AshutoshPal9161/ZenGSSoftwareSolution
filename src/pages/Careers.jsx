@@ -1,10 +1,12 @@
-import React from 'react'
+import React, { useState } from 'react'
 import Header from '../components/Header';
 import "./pages.css"
 import Footer from '../components/Footer';
 
 
 function Careers() {
+    const [isJobHiring, setIsJobHiring] = useState(true);
+    const [selectedDept, setSelectedDept] = useState("all");
 
     const benefits = [
         {
@@ -133,7 +135,7 @@ function Careers() {
                         </div>
                         <div className="lg:col-span-5 hidden md:block">
                             <div className="bg-light-surface border border-light-outline rounded-xl p-3 shadow-sm">
-                                <img src="images/image_1.png" alt="Lala Infotech engineering team collaborating" className="w-full h-auto rounded-lg object-cover" />
+                                <img src="images/Aboutimage1.png" alt="Lala Infotech engineering team collaborating" className="w-full h-auto rounded-lg object-cover" />
                             </div>
                         </div>
                     </div>
@@ -188,81 +190,111 @@ function Careers() {
 
                             {/* departments */}
                             <div className="flex flex-wrap items-center gap-gutter-sm">
-                                {departments.map((dept) => (
-                                    <button
-                                        key={dept.id}
-                                        type="button"
-                                        data-dept={dept.value}
-                                        className={`job-filter px-4 py-2 rounded-full font-body text-label-md ${dept.value === "all"
-                                            ? "bg-light-primary text-light-on-primary"
-                                            : "bg-light-surface border border-light-outline text-light-on-surface"
-                                            }`}
-                                    >
-                                        <span>
-                                            {dept.label}
-                                            {dept.count !== null && ` (${dept.count})`}
-                                        </span>
-                                    </button>
-                                ))}
+                                {departments.map((dept) => {
+                                    if (isJobHiring) {
+                                        return (
+                                            <button
+                                                key={dept.id}
+                                                type="button"
+                                                onClick={() => setSelectedDept(dept.value)}
+                                                data-dept={dept.value}
+                                                className={`job-filter cursor-pointer
+ px-4 py-2 rounded-full font-body text-label-md ${selectedDept === dept.value
+                                                        ? "bg-light-primary text-light-on-primary"
+                                                        : "bg-light-surface border border-light-outline text-light-on-surface"
+                                                    }`}
+                                            >
+                                                {dept.label}
+                                                {dept.count !== null && ` (${dept.count})`}
+                                            </button>
+                                        );
+                                    }
+
+                                    return null;
+                                })}
                             </div>
 
                         </div>
 
-                        {/* <!-- Job List --> */}
-                        <div id="job-list" className="flex flex-col gap-gutter-md">
-                            {jobs.map((job) => (
-                                <article
-                                    key={job.id}
-                                    data-dept={job.department}
-                                    className="job-card bg-light-surface border border-light-outline rounded-lg p-5 md:p-6 shadow-sm flex flex-col md:flex-row md:items-center md:justify-between gap-5 md:gap-8"
-                                >
-                                    <div className="flex flex-col gap-gutter-xs max-w-2xl">
-                                        <div className="flex flex-col sm:flex-row sm:items-center gap-gutter-sm">
-                                            <h3 className="font-headline text-title-sm md:text-title-lg text-light-on-surface">
-                                                {job.title}
-                                            </h3>
 
-                                            <span className="px-2.5 py-0.5 rounded-full bg-light-primary-container text-light-primary font-mono text-[8px] md:text-mono-sm w-fit">
-                                                {job.employmentType}
-                                            </span>
+                        {jobs.filter((job) => selectedDept === "all" || job.department === selectedDept).length > 0 ? (
+                            // Job List
+                            <div id="job-list" className="flex flex-col gap-gutter-md">
+                                {jobs.filter((job) => selectedDept === "all" || job.department === selectedDept).map((job) => (
+
+                                    <article
+                                        key={job.id}
+                                        data-dept={job.department}
+                                        className="job-card bg-light-surface border border-light-outline rounded-lg p-5 md:p-6 shadow-sm flex flex-col md:flex-row md:items-center md:justify-between gap-5 md:gap-8"
+                                    >
+                                        <div className="flex flex-col gap-gutter-xs max-w-2xl">
+                                            <div className="flex flex-col sm:flex-row sm:items-center gap-gutter-sm">
+                                                <h3 className="font-headline text-title-sm md:text-title-lg text-light-on-surface">
+                                                    {job.title}
+                                                </h3>
+
+                                                <span className="px-2.5 py-0.5 rounded-full bg-light-primary-container text-light-primary font-mono text-[8px] md:text-mono-sm w-fit">
+                                                    {job.employmentType}
+                                                </span>
+                                            </div>
+
+                                            <p className="font-body text-mono-sm md:text-body-sm text-light-on-surface-variant">
+                                                Location: {job.location} • Experience: {job.experience}
+                                            </p>
+
+                                            <p className="font-body text-body-sm md:text-body-md text-light-on-surface-variant pt-1">
+                                                {job.description}
+                                            </p>
                                         </div>
 
-                                        <p className="font-body text-mono-sm md:text-body-sm text-light-on-surface-variant">
-                                            Location: {job.location} • Experience: {job.experience}
-                                        </p>
+                                        <a
+                                            href={job.applyLink}
+                                            className="w-full md:w-auto shrink-0 inline-flex items-center justify-center px-6 py-3 rounded bg-light-primary text-light-on-primary hover:bg-primary-10 transition-colors"
+                                        >
+                                            <span className="font-body text-label-md md:text-label-lg">
+                                                Apply Now
+                                            </span>
+                                        </a>
+                                    </article> 
 
-                                        <p className="font-body text-body-sm md:text-body-md text-light-on-surface-variant pt-1">
-                                            {job.description}
-                                        </p>
-                                    </div>
 
-                                    <a
-                                        href={job.applyLink}
-                                        className="w-full md:w-auto shrink-0 inline-flex items-center justify-center px-6 py-3 rounded bg-light-primary text-light-on-primary hover:bg-primary-10 transition-colors"
-                                    >
-                                        <span className="font-body text-label-md md:text-label-lg">
-                                            Apply Now
-                                        </span>
-                                    </a>
-                                </article>
-                            ))}
-                        </div>
 
-                        {/* <!-- Empty State (shown when Design filter is clicked) --> */}
-                        <div id="empty-jobs" hidden className="bg-light-surface border border-light-outline rounded-lg p-12 text-center flex flex-col items-center gap-gutter-sm">
-                            <span className="material-symbols-outlined text-display-md text-light-on-surface-variant" aria-hidden="true">work_off</span>
-                            <h3 className="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">No Open Roles in This Department</h3>
-                            <p className="font-body text-body-md text-light-on-surface-variant max-w-md" data-design-text-token="body-md">
-                                We don&#39;t have an active opening here right now, but we welcome speculative applications from talented specialists.
-                            </p>
-                            <button type="button" id="reset-job-filter" className="mt-2 px-5 py-2.5 rounded bg-light-primary text-light-on-primary font-body text-label-md">
-                                <span data-design-text-token="label-md">View All Openings</span>
-                            </button>
-                        </div>
+                                ))}
+                            </div>
+                        ) : (
+                            // Empty State
+                            <div
+                                id="empty-jobs"
+                                className="bg-light-surface border border-light-outline rounded-lg p-12 text-center flex flex-col items-center gap-gutter-sm"
+                            >
+                                <span className="material-symbols-outlined text-display-md text-light-on-surface-variant" aria-hidden="true">
+                                    work_off
+                                </span>
+
+                                <h3 className="font-headline text-headline-sm text-light-on-surface">
+                                    No Open Roles in This Department
+                                </h3>
+
+                                <p className="font-body text-body-md text-light-on-surface-variant max-w-md">
+                                    We don't have an active opening here right now, but we welcome speculative applications from talented specialists.
+                                </p>
+
+                                <button
+                                    type="button"
+                                    id="reset-job-filter"
+                                    className="mt-2 px-5 py-2.5 rounded bg-light-primary text-light-on-primary font-body text-label-md"
+                                >
+                                    View All Openings
+                                </button>
+                            </div>
+                        )}
+
+
+
                     </div>
                 </section>
 
-            </main>
+            </main >
 
             {/* end main */}
 

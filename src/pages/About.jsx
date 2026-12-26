@@ -84,7 +84,7 @@ function About() {
     },
     {
       id: 2,
-      name: "Sandesh Yadav",
+      name: "Anjali Yadav",
       designation: "Head of AI",
       role: "AI & DATA ENGINEERING LEAD",
       image: "images/image_3.png",
@@ -132,7 +132,7 @@ function About() {
 
             <div className="col-span-6">
               <div className="bg-light-surface border border-light-outline rounded-xl p-3 shadow-sm">
-                <img src="images/image_1.png" alt="Lala Infotech software architects collaborating in a modern studio" className="w-full h-auto rounded-lg object-cover shrink-0" />
+                <img src="images/Aboutimage1.png" alt="ZENGS software architects collaborating in a modern studio" className="w-full h-auto rounded-lg object-cover shrink-0" />
               </div>
             </div>
           </div>

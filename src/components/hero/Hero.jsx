@@ -105,7 +105,7 @@ const Hero = () => {
             category: "FINANCE",
             type: "SAMPLE CASE STUDY",
             title: "FinCore Ledger Platform",
-            image: "images/image_2.png",
+            image: "images/Softimage1.png",
             imageAlt: "FinCore Ledger Platform interface",
             description:
                 "Multi-currency settlement and automated reconciliation platform built with Django REST Framework, React, and MySQL.",
@@ -117,7 +117,7 @@ const Hero = () => {
             category: "HEALTHCARE",
             type: "SAMPLE CASE STUDY",
             title: "MedFlow Clinical Suite",
-            image: "images/image_3.png",
+            image: "images/Softimage2.png",
             imageAlt: "MedFlow Clinical Operations interface",
             description:
                 "Patient intake automation, diagnostic scheduling, and AI-assisted triage workflows for multi-clinic networks.",
@@ -129,7 +129,7 @@ const Hero = () => {
             category: "E-COMMERCE",
             type: "SAMPLE CASE STUDY",
             title: "RetailPulse Commerce Cloud",
-            image: "images/image_4.png",
+            image: "images/Softimage3.png",
             imageAlt: "RetailPulse Omnichannel Commerce interface",
             description:
                 "Unified inventory synchronization, B2B checkout, and real-time order telemetry across regional warehouses.",
@@ -272,7 +272,7 @@ const Hero = () => {
                                 ZenGs Software Solution is an international IT services and software engineering partner delivering custom enterprise platforms, applied AI systems, and scalable digital transformation.
                             </p>
 
-                            <div className="flex flex-wrap items-center gap-gutter-md pt-2 md:w-full">
+                            <div className="flex items-center gap-gutter-md pt-2 md:w-full flex-col md:flex-row">
                                 {/* <!-- COMPONENT: button-primary --> */}
                                 <Link to="/services" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" className="inline-flex items-center justify-center gap-gutter-sm px-6 py-3.5 rounded bg-light-primary text-light-on-primary hover:bg-primary-10 focus-visible:outline focus-visible:outline-offset-2 focus-visible:outline-brand-blue transition-colors duration-state-change ease-state-change w-full md:w-fit">
                                     <span className="font-body text-mono-sm md:text-label-lg" data-design-text-token="label-lg">Explore Our Services</span>
@@ -288,7 +288,7 @@ const Hero = () => {
 
                         <div className="#">
                             <div className="bg-light-surface border border-light-outline rounded-xl p-4 shadow-sm">
-                                <img src="images/image_1.png" alt="Modular enterprise cloud and AI engineering architecture" className="w-full h-auto rounded-lg object-cover" />
+                                <img src="images/heroimage.png" alt="Modular enterprise cloud and AI engineering architecture" className="w-full h-auto rounded-lg object-cover" />
                             </div>
                         </div>
                     </div>
@@ -511,12 +511,12 @@ const Hero = () => {
                                     Selected Software &amp; Platform Case Studies
                                 </h2>
                             </div>
-                            <a href="#portfolio-page" className="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:text-primary-10 shrink-0">
+                            <Link to="/portfolio" className="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:text-primary-10 shrink-0">
                                 <span
                                     className='md:text-label-lg text-mono-sm'
                                     data-design-text-token="label-lg">Explore Full Portfolio</span>
                                 <span className="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
-                            </a>
+                            </Link>
                         </div>
 
                         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
@@ -551,8 +551,8 @@ const Hero = () => {
                                     </div>
 
                                     <footer className="px-6 py-4 border-t border-light-outline flex items-center justify-between">
-                                        <a
-                                            href={project.link}
+                                        <Link
+                                            to={project.link}
                                             className="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:text-primary-10"
                                         >
                                             <span className="md:text-label-lg text-mono-sm">
@@ -565,7 +565,7 @@ const Hero = () => {
                                             >
                                                 arrow_forward
                                             </span>
-                                        </a>
+                                        </Link>
                                     </footer>
                                 </article>
                             ))}
@@ -623,8 +623,8 @@ const Hero = () => {
                                     &#34;ZenGs Software Solution delivered our multi-region settlement backend ahead of schedule with clean documentation our internal engineers could own immediately.&#34;
                                 </p>
                                 <footer className="pt-4 border-t border-light-outline flex flex-col gap-gutter-xs">
-                                    <span className="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Sample Client Representative A</span>
-                                    <span className="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">VP of Engineering, Sample FinTech Partner</span>
+                                    <span className="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md"> Ankush Yadav</span>
+                                    <span className="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">VP of Engineering, FinTech Partner</span>
                                 </footer>
                             </blockquote>
 
@@ -633,8 +633,8 @@ const Hero = () => {
                                     &#34;Their AI workflow team automated our clinical document intake without disrupting existing compliance controls. Reliable communication every sprint.&#34;
                                 </p>
                                 <footer className="pt-4 border-t border-light-outline flex flex-col gap-gutter-xs">
-                                    <span className="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Sample Client Representative B</span>
-                                    <span className="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Operations Director, Sample Healthcare Network</span>
+                                    <span className="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Ankit Patel</span>
+                                    <span className="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Operations Director, Healthcare Network</span>
                                 </footer>
                             </blockquote>
 
@@ -643,8 +643,8 @@ const Hero = () => {
                                     &#34;Migrating our legacy ERP and storefront to a modern React and Django stack cut page load times and gave our operations team real-time visibility.&#34;
                                 </p>
                                 <footer className="pt-4 border-t border-light-outline flex flex-col gap-gutter-xs">
-                                    <span className="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Sample Client Representative C</span>
-                                    <span className="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Chief Technology Officer, Sample Retail Group</span>
+                                    <span className="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Sachin Yadav </span>
+                                    <span className="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Chief Technology Officer, Retail Group</span>
                                 </footer>
                             </blockquote>
                         </div>
@@ -683,4 +683,4 @@ const Hero = () => {
     )
 }
 
-export default Hero
+export default Hero;
